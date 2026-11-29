@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202611281830",
+        "date": "20261129",
+        "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-IN7715485918_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-IN7715485918",
+        "copyright": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
+        "copyrightKeyword": "Sommarøy Norway",
+        "hsh": "a7d9a65e52daa10629b99d6a1aefda2d",
+        "description": "Lit by streetlights as it crosses this narrow stretch of the Norwegian Sea, Sommarøy Bridge is the only road onto the small fishing island that shares its name. From a distance, with its white sand beaches and turquoise waters, you might think you were somewhere tropical. But Sommarøy sits north of the Arctic Circle and those are icy waters you're crossing.",
+        "maplink": "69.623346,18.045599"
+    },
+    {
         "fullstartdate": "202611271830",
         "date": "20261128",
         "url": "https://www.bing.com/th?id=OHR.VltavaPrague_EN-IN7319350687_1920x1080.jpg",
@@ -71,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.JustaHermitage_EN-IN3031288581",
         "copyright": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)",
         "copyrightKeyword": "Ermita Santa Justa chapel",
-        "hsh": "ca6c145b0f6c8d11949d86873c07bc7a",
-        "description": "Tucked into the cliffs of northern Spain's rugged coastline, the 16th-century Hermitage of Santa Justa, seen in today's image, overlooks the crashing waves of the Cantabrian Sea. Built partly into the rock and associated with relics of Saints Justa and Rufina, the small chapel eventually became a pilgrimage site, its sheltered stone walls creating a remarkable contrast with the powerful waves and rocky cliffs surrounding it.",
-        "maplink": "43.42595,-4.09762"
-    },
-    {
-        "fullstartdate": "202611201830",
-        "date": "20261121",
-        "url": "https://www.bing.com/th?id=OHR.RedNice_EN-IN2901720503_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.RedNice_EN-IN2901720503",
-        "copyright": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)",
-        "copyrightKeyword": "Nice France",
-        "hsh": "77acbfa02fe484dc2e5c6c0daf2a520a"
+        "hsh": "ca6c145b0f6c8d11949d86873c07bc7a"
     }
 ]

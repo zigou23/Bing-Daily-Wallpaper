@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202611290300",
+        "date": "20261129",
+        "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_PT-BR9968401323_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_PT-BR9968401323",
+        "copyright": "Ponte Sommarøy vista de cima, Tromso, Noruega (© Roberto Moiola/Sysaworld/Getty Images)",
+        "copyrightKeyword": "Sommarøy Noruega",
+        "hsh": "bf351c086483a5c152b5958416424660",
+        "description": "Iluminada por postes de luz ao cruzar este trecho estreito do Mar da Noruega, a Ponte de Sommarøy é o único acesso rodoviário à pequena ilha pesqueira. Vista de longe, com suas praias de areia branca e águas azul-turquesa, é fácil imaginar que o cenário seja tropical. Sommarøy fica ao norte do Círculo Polar Ártico, e essas águas são geladas. É uma terra de extremos, onde o sol da meia-noite proporciona 69 dias de luz contínua entre maio e julho, enquanto a noite polar mergulha a região na escuridão de novembro a janeiro.",
+        "maplink": "69.623346,18.045599"
+    },
+    {
         "fullstartdate": "202611280300",
         "date": "20261128",
         "url": "https://www.bing.com/th?id=OHR.VltavaPrague_PT-BR9631249556_1920x1080.jpg",
@@ -71,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.JustaHermitage_PT-BR5712827780",
         "copyright": "Ermida de Santa Justa, na Cantábria, Espanha (© Tramont_ana/Getty Images)",
         "copyrightKeyword": "Ermida Santa Justa na Cantábria",
-        "hsh": "f336b69f568488c666786929681ce2d6",
-        "description": "Aninhada nas falésias da costa acidentada do norte da Espanha, a Ermida de Santa Justa, do século XVI e vista na imagem de hoje, debruça-se sobre as ondas que quebram no Mar Cantábrico. Construída em parte dentro da própria rocha e associada a relíquias das santas Justa e Rufina, a pequena capela acabou se tornando um local de peregrinação. Suas paredes de pedra, abrigadas pela falésia, criam um contraste impressionante com as ondas impetuosas e as falésias rochosas ao redor.",
-        "maplink": "43.42595,-4.09762"
-    },
-    {
-        "fullstartdate": "202611210300",
-        "date": "20261121",
-        "url": "https://www.bing.com/th?id=OHR.RedNice_PT-BR5183216039_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.RedNice_PT-BR5183216039",
-        "copyright": "Nice, Provença-Alpes-Costa Azul, França (© Siripong Kaewla-iad/Getty Images)",
-        "copyrightKeyword": "Nice França",
-        "hsh": "84be2a4d54295ac1897a37dbabd47558"
+        "hsh": "f336b69f568488c666786929681ce2d6"
     }
 ]

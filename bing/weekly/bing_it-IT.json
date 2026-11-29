@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202611282300",
+        "date": "20261129",
+        "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_IT-IT5156841920_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_IT-IT5156841920",
+        "copyright": "Ponte di Sommarøy visto dall’alto, Tromsø, Norvegia (© Roberto Moiola/Sysaworld/Getty Images)",
+        "copyrightKeyword": "Sommarøy Norvegia",
+        "hsh": "6834e22af5aabad9b9ed6f247a76f389",
+        "description": "Al calar della sera, i lampioni disegnano una scia luminosa sul ponte di Sommarøy, che collega l’omonima isola di pescatori alla più grande Kvaløya, sfiorando le acque gelide del Mare di Norvegia. Le spiagge bianche e il mare turchese ricordano sorprendentemente i colori dei tropici, nonostante si trovino al Circolo Polare Artico. Qui, tra maggio e luglio il sole non tramonta per 69 interminabili giorni, mentre da novembre a gennaio regna incontrastata la notte polare. Ogni stagione offre ai visitatori esperienze indimenticabili tra fiordi, aurore boreali e suggestivi paesaggi artici.",
+        "maplink": "69.623346,18.045599"
+    },
+    {
         "fullstartdate": "202611272300",
         "date": "20261128",
         "url": "https://www.bing.com/th?id=OHR.VltavaPrague_IT-IT0736491794_1920x1080.jpg",
@@ -71,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.JustaHermitage_IT-IT2553496386",
         "copyright": "Cappella e Eremo di Santa Justa, Cantabria, Spagna (© Tramont_ana/Getty Images)",
         "copyrightKeyword": "Cappella Ermita Santa Justa",
-        "hsh": "7527c7bc76fa9e24c962fa8460a0a88f",
-        "description": "Incastonato nelle scogliere della frastagliata costa settentrionale della Spagna, l’Eremo di Santa Justa, risalente al XVI secolo, domina le onde impetuose del Mar Cantabrico. Parzialmente scavata nella roccia e tradizionalmente associata alle reliquie delle sante Giusta e Rufina, la piccola cappella divenne nel tempo meta di pellegrinaggi. Le sue pareti in pietra, protette dalla roccia, creano un suggestivo contrasto con la forza del mare e le scogliere che la circondano.",
-        "maplink": "43.42595,-4.09762"
-    },
-    {
-        "fullstartdate": "202611202300",
-        "date": "20261121",
-        "url": "https://www.bing.com/th?id=OHR.RedNice_IT-IT2041247927_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.RedNice_IT-IT2041247927",
-        "copyright": "Nizza, Provenza-Alpi-Costa Azzurra, Francia (© Siripong Kaewla-iad/Getty Images)",
-        "copyrightKeyword": "Nizza Francia",
-        "hsh": "d95b3b3feecf490838a06b1caeae9e8e"
+        "hsh": "7527c7bc76fa9e24c962fa8460a0a88f"
     }
 ]
