@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202611290500",
+        "date": "20261129",
+        "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-CA3933515001_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-CA3933515001",
+        "copyright": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
+        "copyrightKeyword": "Sommaroy Norway",
+        "hsh": "37c872f3b03a051294688b90c9c52957",
+        "description": "Connected to the mainland by the narrow Sommarøy Bridge, the small island of Sommarøy offers a landscape that seems almost tropical at first glance, with white-sand beaches and remarkably clear turquoise waters. Yet this remote community lies well above the Arctic Circle on Norway’s northern coast, where nature shapes daily life through dramatic seasonal contrasts. During summer, the midnight sun bathes the region in continuous daylight for weeks, while winter brings long periods of darkness and ideal conditions for viewing the Northern Lights. Whether exploring nearby fjords, spotting Arctic wildlife or simply taking in the coastal scenery, visitors are rewarded with an unforgettable glimpse of Norway’s far north.",
+        "maplink": "69.623346,18.045599"
+    },
+    {
         "fullstartdate": "202611280500",
         "date": "20261128",
         "url": "https://www.bing.com/th?id=OHR.VltavaPrague_EN-CA3635435343_1920x1080.jpg",
@@ -71,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.JustaHermitage_EN-CA5542255570",
         "copyright": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)",
         "copyrightKeyword": "Ermita Santa Justa chapel",
-        "hsh": "57a60e6d37449675a3ce649771f721b6",
-        "description": "Tucked into the cliffs of northern Spain's rugged coastline, the 16th-century Hermitage of Santa Justa seen in today's image overlooks the crashing waves of the Cantabrian Sea. Built partly into the rock and associated with relics of Saints Justa and Rufina, the small chapel eventually became a pilgrimage site, its sheltered stone walls creating a remarkable contrast with the powerful waves and rocky cliffs surrounding it.",
-        "maplink": "43.42595,-4.09762"
-    },
-    {
-        "fullstartdate": "202611210500",
-        "date": "20261121",
-        "url": "https://www.bing.com/th?id=OHR.RedNice_EN-CA5974961332_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.RedNice_EN-CA5974961332",
-        "copyright": "Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)",
-        "copyrightKeyword": "Nice France",
-        "hsh": "bde8dd3e9394bb7b6a2c291a1a86de1b"
+        "hsh": "57a60e6d37449675a3ce649771f721b6"
     }
 ]
