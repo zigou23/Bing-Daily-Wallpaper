@@ -1,5 +1,27 @@
 [
     {
+        "fullstartdate": "202612010800",
+        "date": "20261201",
+        "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978",
+        "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+        "copyrightKeyword": "Antarctica Day",
+        "hsh": "ff9ffaf25b65ffa33c627e42c256e408",
+        "description": "Who better to wish us a happy Antarctica Day than this waddle of emperor penguins, one of the frozen continent's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learned to adapt to Antarctica's inhospitable climate. The emperors' dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share—they huddle together in groups, shuffling around so each gets a turn in the center, where it's warmest.",
+        "maplink": "-78.984829,75.491598"
+    },
+    {
+        "fullstartdate": "202611300800",
+        "date": "20261130",
+        "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839",
+        "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
+        "copyrightKeyword": "St Andrew's Day",
+        "hsh": "fa120d240a481d8e0821bf24cfc9b28b",
+        "description": "Happy St. Andrew's Day! To celebrate the Scottish holiday, we're looking out over one of Scotland's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, layers of heavy lava settled here on top of soft clay and rock, before gradually sliding down toward the sea. It left steep slopes, hidden plateaus, and jagged rock formations along the Trotternish Peninsula, which forms Skye's northernmost tip.",
+        "maplink": "57.655679,-6.277862"
+    },
+    {
         "fullstartdate": "202611290800",
         "date": "20261129",
         "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg",
@@ -60,27 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564",
         "copyright": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)",
         "copyrightKeyword": "Eurasian red squirrel",
-        "hsh": "75a2fbfe8c20f538428ecf2aca696467",
-        "description": "As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and newer conifer woodlands, with plentiful habitat and food for squirrels foraging for Scots pine seeds, nuts, and other tasty morsels year-round. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.",
-        "maplink": "57.0833,-3.6667"
-    },
-    {
-        "fullstartdate": "202611230800",
-        "date": "20261123",
-        "url": "https://www.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770",
-        "copyright": "Fiddlehead fern (© Reza Saputra/Getty Images)",
-        "copyrightKeyword": "fibonacci day",
-        "hsh": "41dc6134210c2c00e8f1c3fa298af656",
-        "description": "Today's image shows the gradual coiling of a young fiddlehead's tip, echoing the geometric patterns seen throughout nature. In math, the Fibonacci sequence follows a similar progression, each number formed by adding the two before it: 0, 1, 1, 2, 3, 5, 8, and so on. Today is Fibonacci Day, chosen for the numbers of the date (11/23) to honor the sequence. Eventually the young fern frond shown here will unfurl as it grows, but elsewhere in the plant world, the sequence will continue to appear in the spiraling arrangements of sunflower heads, pinecones, succulents, and pineapples."
-    },
-    {
-        "fullstartdate": "202611220800",
-        "date": "20261122",
-        "url": "https://www.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816",
-        "copyright": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)",
-        "copyrightKeyword": "Ermita Santa Justa chapel",
-        "hsh": "27a6577f0d2d5462fa3a35fc50bb1726"
+        "hsh": "75a2fbfe8c20f538428ecf2aca696467"
     }
 ]

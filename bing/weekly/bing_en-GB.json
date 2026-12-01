@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612010000",
+        "date": "20261202",
+        "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369",
+        "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+        "copyrightKeyword": "Antarctica Day",
+        "hsh": "584c6735f4c6c6cd2a1b9f6039ca0de6",
+        "description": "Who better to wish us a happy Antarctica Day than this waddle of emperor penguins, one of the frozen continent's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learnt to adapt to Antarctica's inhospitable climate. Their dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share – they huddle together in groups, shuffling around so each gets a turn in the centre, where it's warmest.",
+        "maplink": "-78.984829,75.491598"
+    },
+    {
         "fullstartdate": "202611300000",
         "date": "20261201",
         "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-GB0968932187_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_EN-GB7505295031",
         "copyright": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)",
         "copyrightKeyword": "Eurasian red squirrel",
-        "hsh": "c29d16eec78f3f9a549965529b4339ac",
-        "description": "As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and more recently planted conifer woodlands, providing valuable habitat and food for squirrels foraging for Scots pine seeds, nuts and other tasty morsels throughout the year. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.",
-        "maplink": "57.0833,-3.6667"
-    },
-    {
-        "fullstartdate": "202611230000",
-        "date": "20261124",
-        "url": "https://www.bing.com/th?id=OHR.FibonacciFern_EN-GB6785963710_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.FibonacciFern_EN-GB6785963710",
-        "copyright": "Fiddlehead fern (© Reza Saputra/Getty Images)",
-        "copyrightKeyword": "fibonacci day",
-        "hsh": "52a5fe670092406438350c5c09de9d00"
+        "hsh": "c29d16eec78f3f9a549965529b4339ac"
     }
 ]
