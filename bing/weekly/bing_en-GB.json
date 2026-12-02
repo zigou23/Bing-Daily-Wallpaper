@@ -1,12 +1,23 @@
 [
     {
+        "fullstartdate": "202612020000",
+        "date": "20261203",
+        "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_EN-GB2954604986_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_EN-GB2954604986",
+        "copyright": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)",
+        "copyrightKeyword": "valletta malta",
+        "hsh": "12f66e977b93aebfd36e5ad1e59a286f",
+        "description": "The fortress city of Valletta towers above the coast of Malta, surrounded by imposing walls rising out of the Mediterranean Sea. Founded in 1566, a year after the island was besieged by the Ottoman Empire, it was built by the ruling Knights of the Order of St John to ward off future invasions.",
+        "maplink": "35.898866,14.512414"
+    },
+    {
         "fullstartdate": "202612010000",
         "date": "20261202",
         "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_1920x1080.jpg",
         "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369",
         "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
         "copyrightKeyword": "Antarctica Day",
-        "hsh": "584c6735f4c6c6cd2a1b9f6039ca0de6",
+        "hsh": "677f179b1a377a7e493bf22c63017c0d",
         "description": "Who better to wish us a happy Antarctica Day than this waddle of emperor penguins, one of the frozen continent's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learnt to adapt to Antarctica's inhospitable climate. Their dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share – they huddle together in groups, shuffling around so each gets a turn in the centre, where it's warmest.",
         "maplink": "-78.984829,75.491598"
     },
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SunsetPoint_EN-GB6418180336",
         "copyright": "Sunset Point, Bryce Canyon National Park, Utah, USA (© Colin D. Young/Alamy)",
         "copyrightKeyword": "Bryce Canyon National Park",
-        "hsh": "43b003166a8599c3d9b6b45f34cda1e6",
-        "description": "Snow transforms Bryce Canyon National Park, blanketing the landscape in white while its fiery orange-red hoodoos rise above the snowy terrain. Seen from Sunset Point, one of the park's best-known viewpoints, these fantastical shapes are part of the Claron Formation, a collection of sedimentary rocks deposited around 50 million years ago and later sculpted by weathering and erosion. Because much of the park lies above 2,440 metres, snow can arrive as early as October. In today's image, snow clings to the canyon's ridges and spires while mist drifts across the cliffs, creating an iconic winter scene in the American Southwest.",
-        "maplink": "37.623535,-112.167279"
-    },
-    {
-        "fullstartdate": "202611240000",
-        "date": "20261125",
-        "url": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_EN-GB7505295031_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_EN-GB7505295031",
-        "copyright": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)",
-        "copyrightKeyword": "Eurasian red squirrel",
-        "hsh": "c29d16eec78f3f9a549965529b4339ac"
+        "hsh": "43b003166a8599c3d9b6b45f34cda1e6"
     }
 ]

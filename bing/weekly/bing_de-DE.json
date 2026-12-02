@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612012300",
+        "date": "20261202",
+        "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758",
+        "copyright": "Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images)",
+        "copyrightKeyword": "Valletta, Malta",
+        "hsh": "fb942fddb1fd198ef13af24c836cf663",
+        "description": "Die Festungsstadt Valletta thront über der Küste Maltas, geschützt durch die hoch aus dem Mittelmeer ragende, imposante Stadtmauer. Gegründet wurde die befestigte Stadt von den damaligen Herrschern, den Rittern des Johanniterordens, im Jahr 1566. Ein Jahr, nachdem der Inselstaat vom Osmanischen Reich belagert worden war, sollte sie künftige Invasionen abwehren.",
+        "maplink": "35.898866,14.512414"
+    },
+    {
         "fullstartdate": "202611302300",
         "date": "20261201",
         "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SunsetPoint_DE-DE0548911114",
         "copyright": "Sunset Point, Bryce-Canyon-Nationalpark, Utah (© Colin D. Young/Alamy)",
         "copyrightKeyword": "Bryce-Canyon-Nationalpark",
-        "hsh": "0fad4c5de1561083b355c0af491b8436",
-        "description": "Schnee verwandelt den Bryce-Canyon-Nationalpark und hüllt die Landschaft in Weiß, während sich die feurig orange-roten Hoodoos über das verschneite Gelände erheben. Vom Sunset Point aus, einem der berühmtesten Aussichtspunkte des Parks, betrachtet, sind diese fantasievollen Formen Teil der Claron-Formation, deren Kalkstein vor etwa 50 Millionen Jahren abgelagert und später durch Verwitterung und Erosion geformt wurde. Da ein Großteil des Parks über 2.400 Meter hoch liegt, kann es bereits im Oktober schneien. Auf dem heutigen Bild liegt Schnee auf den Graten und Felsspitzen des Canyons, während Nebel über die Klippen zieht und so eine einzigartige Winterlandschaft im Südwesten der USA schafft.",
-        "maplink": "37.623535,-112.167279"
-    },
-    {
-        "fullstartdate": "202611232300",
-        "date": "20261124",
-        "url": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_DE-DE7485834001_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_DE-DE7485834001",
-        "copyright": "Eichhörnchen (Sciurus vulgaris) im Cairngorms-Nationalpark, Highlands, Schottland (© Scotland: The Big Picture/Minden Pictures)",
-        "copyrightKeyword": "Eurasisches Eichhörnchen",
-        "hsh": "b2b78b437c78d3157e123d3df1ac6c4a"
+        "hsh": "0fad4c5de1561083b355c0af491b8436"
     }
 ]

@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612020300",
+        "date": "20261202",
+        "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_PT-BR7022481952_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_PT-BR7022481952",
+        "copyright": "A cidade histórica de Valletta, Malta (© RudyBalasko/Getty Images)",
+        "copyrightKeyword": "valletta malta",
+        "hsh": "c57fe5d5ebb2ed7fd896a4058e3f609f",
+        "description": "A cidade-fortaleza de Valletta ergue-se imponente sobre a costa de Malta, cercada por muralhas grandiosas que parecem emergir do Mar Mediterrâneo. Fundada em 1566, um ano depois de Malta ter sido sitiada pelo Império Otomano, a cidade foi construída pelos cavaleiros da Ordem de São João, que governavam a ilha, com o objetivo de repelir futuras invasões. Valletta foi erguida com calcário extraído localmente, o que lhe confere um tom cor de mel. Reconhecida como Patrimônio Mundial da UNESCO, abriga uma das maiores concentrações de monumentos históricos do mundo.",
+        "maplink": "35.898866,14.512414"
+    },
+    {
         "fullstartdate": "202612010300",
         "date": "20261201",
         "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_PT-BR4857749452_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SunsetPoint_PT-BR6763339998",
         "copyright": "Sunset Point, Parque Nacional Bryce Canyon, Utah (© Colin D. Young/Alamy)",
         "copyrightKeyword": "Parque Nacional Bryce Canyon",
-        "hsh": "550cb97071885600c58ac2e79f0f8744",
-        "description": "A neve transforma o Parque Nacional Bryce Canyon, cobrindo a paisagem de branco enquanto seus impressionantes hoodoos em tons de laranja e vermelho se elevam acima do terreno nevado. Vistas do Sunset Point, um dos mirantes mais famosos do parque, essas formações de aparência fantástica fazem parte da Formação Claron, cujo calcário foi depositado há cerca de 50 milhões de anos e, mais tarde, moldado pelo intemperismo e pela erosão. Como grande parte do parque fica a mais de 2.400 metros de altitude, a neve pode chegar já em outubro. Na imagem de hoje, ela se acumula nas cristas e nos pináculos do cânion, enquanto a névoa desliza pelos penhascos, criando uma cena de inverno emblemática no sudoeste dos Estados Unidos.",
-        "maplink": "37.623535,-112.167279"
-    },
-    {
-        "fullstartdate": "202611240300",
-        "date": "20261124",
-        "url": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_PT-BR6516004781_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_PT-BR6516004781",
-        "copyright": "Esquilo-vermelho (Sciurus vulgaris) no Parque Nacional de Cairngorms, Highlands, Escócia (© Scotland: The Big Picture/Minden Pictures)",
-        "copyrightKeyword": "Esquilo-vermelho-eurasiático",
-        "hsh": "a597c5702d5799b26412f5bcacbb7da3"
+        "hsh": "550cb97071885600c58ac2e79f0f8744"
     }
 ]

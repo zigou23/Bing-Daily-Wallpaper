@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612012300",
+        "date": "20261202",
+        "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_ES-ES7433688038_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_ES-ES7433688038",
+        "copyright": "La ciudad histórica de La Valeta, Malta (© RudyBalasko/Getty Images)",
+        "copyrightKeyword": "valletta malta",
+        "hsh": "8e5349283d1584a6a7ca680072431653",
+        "description": "La ciudad fortificada de La Valeta se alza sobre la costa de Malta, rodeada de imponentes murallas que emergen del mar Mediterráneo.Fundada en 1566, un año después de que la nación insular sufriera el asedio del Imperio otomano, fue construida por los caballeros de la Orden de San Juan, que gobernaban la isla, para disuadir futuras invasiones.",
+        "maplink": "35.898866,14.512414"
+    },
+    {
         "fullstartdate": "202611302300",
         "date": "20261201",
         "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ES-ES7170202449_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SunsetPoint_ES-ES7252349167",
         "copyright": "Sunset Point, Parque Nacional Bryce Canyon, Utah (© Colin D. Young/Alamy)",
         "copyrightKeyword": "Parque Nacional del Cañón Bryce",
-        "hsh": "ff93d5d087ad398e683a7c315a6398e5",
-        "description": "La nieve cubre los hoodoos de Bryce Canyon, en Utah, y acentúa las formas de estas extraordinarias columnas de roca. Aunque se denomina cañón, Bryce es en realidad una sucesión de anfiteatros naturales excavados en el borde de una elevada meseta.",
-        "maplink": "37.623535,-112.167279"
-    },
-    {
-        "fullstartdate": "202611232300",
-        "date": "20261124",
-        "url": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_ES-ES5472061849_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_ES-ES5472061849",
-        "copyright": "Ardilla roja (Sciurus vulgaris) en el Parque Nacional Cairngorms, Tierras Altas de Escocia (© Scotland: The Big Picture/Minden Pictures)",
-        "copyrightKeyword": "Ardilla roja Euroasiática",
-        "hsh": "d9e2adce5ec4e57d2449f501f9e3e7e7"
+        "hsh": "ff93d5d087ad398e683a7c315a6398e5"
     }
 ]
