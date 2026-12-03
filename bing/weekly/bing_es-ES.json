@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612022300",
+        "date": "20261203",
+        "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064",
+        "copyright": "Baniano indio sobre un arco en ruinas, Parque Nacional de Ranthambore, India (© Vincent Grafhorst/Minden Pictures)",
+        "copyrightKeyword": "Parque Nacional Ranthambore",
+        "hsh": "4746f917b03e61f3f7b7fba25e16a6e9",
+        "description": "En lo más profundo del Parque Nacional de Ranthambore echan raíces los banianos indios. Mientras los demás árboles crecen de abajo arriba, las semillas del baniano brotan en ramas, edificios o ruinas, depositadas por las aves que pasan. Una vez allí, sus raíces aéreas descienden hasta el suelo y se van engrosando hasta convertirse en troncos que sostienen las ramas. Esto permite que estas higueras se extiendan por enormes superficies, y den fruto y cobijo a la fauna y una sombra bienvenida a las personas.",
+        "maplink": "27.304257,76.582332"
+    },
+    {
         "fullstartdate": "202612012300",
         "date": "20261202",
         "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_ES-ES7433688038_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.RFHilo_ES-ES7516757686",
         "copyright": "Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos (© Peter Unger/Getty Images)",
         "copyrightKeyword": "Rainbow Falls Río Wailuku Hawái",
-        "hsh": "8ca5498caafc85f01c74332c0071256f",
-        "description": "Rainbow Falls cae unos 24 metros sobre una antigua gruta de lava en el río Wailuku, cerca de Hilo, en la isla de Hawái. Su nombre se debe a los arcoíris que suelen formarse en la bruma cuando la luz del sol alcanza la cascada durante la mañana.",
-        "maplink": "19.718779,-155.108611"
-    },
-    {
-        "fullstartdate": "202611242300",
-        "date": "20261125",
-        "url": "https://www.bing.com/th?id=OHR.SunsetPoint_ES-ES7252349167_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.SunsetPoint_ES-ES7252349167",
-        "copyright": "Sunset Point, Parque Nacional Bryce Canyon, Utah (© Colin D. Young/Alamy)",
-        "copyrightKeyword": "Parque Nacional del Cañón Bryce",
-        "hsh": "ff93d5d087ad398e683a7c315a6398e5"
+        "hsh": "8ca5498caafc85f01c74332c0071256f"
     }
 ]

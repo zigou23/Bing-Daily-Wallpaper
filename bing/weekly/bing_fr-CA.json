@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612030500",
+        "date": "20261203",
+        "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-CA5942727388_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-CA5942727388",
+        "copyright": "Banian indien sur une arche en ruine, parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures)",
+        "copyrightKeyword": "Parc national Ranthambore",
+        "hsh": "9bf0a734b63d696f57be8e3bc97d870b",
+        "description": "Au cœur du parc national de Ranthambore, au Rajasthan, les banians indiens témoignent de l’étonnante capacité de la nature à transformer son environnement. Contrairement à la plupart des arbres, leurs graines germent souvent sur des bâtiments, des murs ou des ruines, où elles sont déposées par les oiseaux. Leurs racines aériennes descendent ensuite vers le sol et s’épaississent progressivement, formant de nouveaux troncs qui leur permettent de s’étendre sur de vastes superficies. Sur cette image, un banian enveloppe les vestiges d’une ancienne structure de pierre. Datant parfois de plus de mille ans, ces ruines sont lentement réinvesties par la forêt, où la nature reprend peu à peu possession des lieux.",
+        "maplink": "27.304257,76.582332"
+    },
+    {
         "fullstartdate": "202612020500",
         "date": "20261202",
         "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_FR-CA9725687188_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.RFHilo_FR-CA2661177529",
         "copyright": "Rainbow Falls sur la rivière Wailuku, Hilo, Hawaii, États-Unis (© Peter Unger/Getty Images)",
         "copyrightKeyword": "Rainbow Falls rivière Wailuku Hawaii",
-        "hsh": "c2b75d120ffb275b991daeedbca672e6",
-        "description": "L’eau, la lumière du soleil et une végétation luxuriante se rencontrent à Rainbow Falls, près de Hilo, sur la grande île d’Hawaii. À cet endroit, la rivière Wailuku plonge d’une hauteur d’environ 24 mètres au-dessus d’une falaise de lave, projetant une fine brume dans le bassin situé en contrebas. Les matins ensoleillés, cette brume capte la lumière et forme souvent les arcs-en-ciel qui ont donné leur nom aux chutes. Connue en hawaïen sous le nom de Waiānuenue, qui signifie « eau arc-en-ciel », cette spectaculaire cascade est entourée d’une végétation tropicale abondante et occupe une place particulière dans les légendes hawaïennes.",
-        "maplink": "19.718779,-155.108611"
-    },
-    {
-        "fullstartdate": "202611250500",
-        "date": "20261125",
-        "url": "https://www.bing.com/th?id=OHR.SunsetPoint_FR-CA2469732400_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.SunsetPoint_FR-CA2469732400",
-        "copyright": "Sunset Point, Parc national Bryce Canyon, Utah (© Colin D. Young/Alamy)",
-        "copyrightKeyword": "Parc national Bryce Canyon",
-        "hsh": "bcd6e0a4ba97f98cd42ec37dbc610ed1"
+        "hsh": "c2b75d120ffb275b991daeedbca672e6"
     }
 ]
