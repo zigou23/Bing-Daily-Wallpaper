@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612051500",
+        "date": "20261206",
+        "url": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336",
+        "copyright": "ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー (© ZoltanGabor/Getty Images)",
+        "copyrightKeyword": "漁夫の砦",
+        "hsh": "393cd3ca1422d535ea480676b789086d",
+        "description": "ハンガリーの首都ブダペストにある漁夫の砦は、ドナウ川と美しい街並みを一望できる人気のスポットです。1895年から1902年にかけて建てられたこの建物には、ハンガリー建国に関わった7つの部族を象徴する塔が並んでいます。おとぎ話に出てきそうな石造りの塔の向こうには、ゆったりと流れるドナウ川と壮麗な国会議事堂が見えます。夕暮れには街が色鮮やかな空に包まれ、まるで映画のワンシーンのような景色が広がります。",
+        "maplink": "47.502151,19.034719"
+    },
+    {
         "fullstartdate": "202612041500",
         "date": "20261205",
         "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932",
         "copyright": "上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)",
         "copyrightKeyword": "ソマロイ ノルウェー",
-        "hsh": "85dc78ef79c700464ebc90a2e100b1f8",
-        "description": "ノルウェー北部にあるソマロイ島には、小さな漁村があります。島へはソマロイ橋を渡って行くことができます。白い砂浜とターコイズブルーの海が広がり、まるで南国のリゾートのようですが、実は北極圏にあります。夏には太陽が沈まない白夜が約69日間続き、冬には太陽が昇らない極夜が訪れます。冬はオーロラ、夏はフィヨルドの美しい景色など、季節ごとに違った自然の魅力を楽しめます。",
-        "maplink": "69.623346,18.045599"
-    },
-    {
-        "fullstartdate": "202611271500",
-        "date": "20261128",
-        "url": "https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170",
-        "copyright": "旧市街とヴルタヴァ川、プラハ、チェコ (© Lara_Uhryn/Getty Images)",
-        "copyrightKeyword": "プラハ 橋",
-        "hsh": "d0a808c2b76ea1a25dbd3b39f79bfe0f"
+        "hsh": "85dc78ef79c700464ebc90a2e100b1f8"
     }
 ]

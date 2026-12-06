@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612052300",
+        "date": "20261206",
+        "url": "https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BlueDanube_ES-ES8407881629",
+        "copyright": "Bastión de los Pescadores con vistas al río Danubio, Budapest, Hungría (© ZoltanGabor/Getty Images)",
+        "copyrightKeyword": "Bastión de los Pescadores",
+        "hsh": "7bcac1286d96e6e7845c8edb1fe88e94",
+        "description": "Ubicado sobre el Danubio, el Bastión de los Pescadores ofrece amplias vistas de Budapest desde el histórico barrio del Castillo de Buda, parte de un sitio Patrimonio de la Humanidad de la UNESCO. Construido entre 1895 y 1902 para conmemorar el milenario del Estado húngaro, este bastión de inspiración medieval cuenta con siete torres que simbolizan a los jefes magiares asociados con la fundación de Hungría en el año 895. En la imagen de hoy, las torres de piedra del Bastión, dignas de un cuento, se asoman al serpenteante Danubio hacia el destacado edificio del Parlamento húngaro, mientras el resto de Budapest resplandece bajo un colorido cielo vespertino, creando un panorama onírico y cinematográfico.",
+        "maplink": "47.502151,19.034719"
+    },
+    {
         "fullstartdate": "202612042300",
         "date": "20261205",
         "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_ES-ES6056121075_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_ES-ES6268442520",
         "copyright": "Puente de Sommarøy visto desde arriba, Tromsø, Noruega (© Roberto Moiola/Sysaworld/Getty Images)",
         "copyrightKeyword": "Sommarøy Noruega",
-        "hsh": "5d228cc36dde2bc32d446d730433742e",
-        "description": "Iluminado por farolas al cruzar este estrecho tramo del mar de Noruega, el puente de Sommarøy es la única carretera que conduce a la pequeña isla pesquera que comparte su nombre. Desde lejos, con sus playas de arena blanca y sus aguas turquesa, podrías pensar que estás en algún lugar tropical. Pero Sommarøy se encuentra al norte del círculo polar ártico, y las aguas que cruzas son gélidas.",
-        "maplink": "69.623346,18.045599"
-    },
-    {
-        "fullstartdate": "202611272300",
-        "date": "20261128",
-        "url": "https://www.bing.com/th?id=OHR.VltavaPrague_ES-ES8901377082_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.VltavaPrague_ES-ES8901377082",
-        "copyright": "Casco antiguo y río Moldava, Praga, Chequia (© Lara_Uhryn/Getty Images)",
-        "copyrightKeyword": "Puentes de Praga",
-        "hsh": "9b9e807e14daed84db1287e15ba3deff"
+        "hsh": "5d228cc36dde2bc32d446d730433742e"
     }
 ]

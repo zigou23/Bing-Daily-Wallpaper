@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612052300",
+        "date": "20261206",
+        "url": "https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273",
+        "copyright": "Bastione dei Pescatori sul Danubio, Budapest, Ungheria (© ZoltanGabor/Getty Images)",
+        "copyrightKeyword": "bastione dei pescatori",
+        "hsh": "0d0a7cae58a62074d1586cdebf0a14ed",
+        "description": "Dall’alto del Castello di Buda, patrimonio UNESCO, il Bastione dei Pescatori offre una vista mozzafiato sulla città di Budapest. Costruito tra il 1895 e il 1902 per celebrare il millennio dello Stato ungherese, il castello richiama l’architettura medievale con sette torri dedicate ai capi delle tribù magiare, legati alla fondazione dell’Ungheria nell’895. Nell’immagine di oggi, le fiabesche torri di pietra sovrastano il Danubio, oltre il quale si staglia il Palazzo del Parlamento, mentre la città si tinge dei colori della sera creando un panorama da sogno.",
+        "maplink": "47.502151,19.034719"
+    },
+    {
         "fullstartdate": "202612042300",
         "date": "20261205",
         "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_IT-IT5156841920",
         "copyright": "Ponte di Sommarøy visto dall’alto, Tromsø, Norvegia (© Roberto Moiola/Sysaworld/Getty Images)",
         "copyrightKeyword": "Sommarøy Norvegia",
-        "hsh": "d70aef49c822404d4554faee6d057828",
-        "description": "Al calar della sera, i lampioni disegnano una scia luminosa sul ponte di Sommarøy, che collega l’omonima isola di pescatori alla più grande Kvaløya, sfiorando le acque gelide del Mare di Norvegia. Le spiagge bianche e il mare turchese ricordano sorprendentemente i colori dei tropici, nonostante si trovino al Circolo Polare Artico. Qui, tra maggio e luglio il sole non tramonta per 69 interminabili giorni, mentre da novembre a gennaio regna incontrastata la notte polare. Ogni stagione offre ai visitatori esperienze indimenticabili tra fiordi, aurore boreali e suggestivi paesaggi artici.",
-        "maplink": "69.623346,18.045599"
-    },
-    {
-        "fullstartdate": "202611272300",
-        "date": "20261128",
-        "url": "https://www.bing.com/th?id=OHR.VltavaPrague_IT-IT0736491794_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.VltavaPrague_IT-IT0736491794",
-        "copyright": "Città Vecchia, fiume Moldava, Praga, Cechia (© Lara_Uhryn/Getty Images)",
-        "copyrightKeyword": "Ponti di Praga",
-        "hsh": "05cd29fc067435922119f5c48632aafe"
+        "hsh": "d70aef49c822404d4554faee6d057828"
     }
 ]

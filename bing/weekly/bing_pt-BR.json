@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612060300",
+        "date": "20261206",
+        "url": "https://www.bing.com/th?id=OHR.BlueDanube_PT-BR5392580478_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BlueDanube_PT-BR5392580478",
+        "copyright": "Bastião dos Pescadores com vista para o rio Danúbio, Budapeste, Hungria (© ZoltanGabor/Getty Images)",
+        "copyrightKeyword": "Bastião dos pescadores",
+        "hsh": "b702b0ead2aaefb7fa67b7b0a0cb2ccb",
+        "description": "Erguido no alto, acima do rio Danúbio, o Bastião dos Pescadores oferece vistas panorâmicas de Budapeste a partir do histórico Distrito do Castelo de Buda, que integra um Patrimônio Mundial da UNESCO. Construído entre 1895 e 1902 para celebrar o milésimo aniversário do Estado húngaro, o monumento, inspirado na arquitetura medieval, possui sete torres que simbolizam os chefes magiares associados à fundação da Hungria, em 895. Na imagem de hoje, as torres de pedra do Bastião, que parecem saídas de um conto de fadas, contemplam o sinuoso Danúbio em direção ao imponente edifício do Parlamento Húngaro, enquanto o restante de Budapeste brilha sob um céu colorido ao entardecer, criando um panorama de atmosfera cinematográfica e quase onírica.",
+        "maplink": "47.502151,19.034719"
+    },
+    {
         "fullstartdate": "202612050300",
         "date": "20261205",
         "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_PT-BR5211681438_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_PT-BR9968401323",
         "copyright": "Ponte Sommarøy vista de cima, Tromso, Noruega (© Roberto Moiola/Sysaworld/Getty Images)",
         "copyrightKeyword": "Sommarøy Noruega",
-        "hsh": "bf351c086483a5c152b5958416424660",
-        "description": "Iluminada por postes de luz ao cruzar este trecho estreito do Mar da Noruega, a Ponte de Sommarøy é o único acesso rodoviário à pequena ilha pesqueira. Vista de longe, com suas praias de areia branca e águas azul-turquesa, é fácil imaginar que o cenário seja tropical. Sommarøy fica ao norte do Círculo Polar Ártico, e essas águas são geladas. É uma terra de extremos, onde o sol da meia-noite proporciona 69 dias de luz contínua entre maio e julho, enquanto a noite polar mergulha a região na escuridão de novembro a janeiro.",
-        "maplink": "69.623346,18.045599"
-    },
-    {
-        "fullstartdate": "202611280300",
-        "date": "20261128",
-        "url": "https://www.bing.com/th?id=OHR.VltavaPrague_PT-BR9631249556_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.VltavaPrague_PT-BR9631249556",
-        "copyright": "Cidade Antiga e rio Vltava, Praga, República Tcheca (© Lara_Uhryn/Getty Images)",
-        "copyrightKeyword": "Praga Pontes",
-        "hsh": "9c380a87b75f4a8299989cb35c5fbed8"
+        "hsh": "bf351c086483a5c152b5958416424660"
     }
 ]

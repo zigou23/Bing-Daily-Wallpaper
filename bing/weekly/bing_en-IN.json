@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612051830",
+        "date": "20261206",
+        "url": "https://www.bing.com/th?id=OHR.BlueDanube_EN-IN9151016317_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BlueDanube_EN-IN9151016317",
+        "copyright": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
+        "copyrightKeyword": "fishermans bastion",
+        "hsh": "aad1e3b367a504601570db2bad236e01",
+        "description": "Perched high above the Danube River, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolising the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's stone towers look across the winding Danube towards the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
+        "maplink": "47.502151,19.034719"
+    },
+    {
         "fullstartdate": "202612041830",
         "date": "20261205",
         "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-IN7715485918",
         "copyright": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
         "copyrightKeyword": "Sommarøy Norway",
-        "hsh": "77195f90134926d594247dc8b28da809",
-        "description": "Lit by streetlights as it crosses this narrow stretch of the Norwegian Sea, Sommarøy Bridge is the only road onto the small fishing island that shares its name. From a distance, with its white sand beaches and turquoise waters, you might think you were somewhere tropical. But Sommarøy sits north of the Arctic Circle and those are icy waters you're crossing.",
-        "maplink": "69.623346,18.045599"
-    },
-    {
-        "fullstartdate": "202611271830",
-        "date": "20261128",
-        "url": "https://www.bing.com/th?id=OHR.VltavaPrague_EN-IN7319350687_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.VltavaPrague_EN-IN7319350687",
-        "copyright": "Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)",
-        "copyrightKeyword": "Prague bridges",
-        "hsh": "2045756ed86a09cbdcb9dc1a3bb177fd"
+        "hsh": "77195f90134926d594247dc8b28da809"
     }
 ]
