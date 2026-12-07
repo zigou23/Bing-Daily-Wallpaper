@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612060500",
+        "date": "20261206",
+        "url": "https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385",
+        "copyright": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
+        "copyrightKeyword": "fishermans bastion",
+        "hsh": "61d94af1af528710f1ccb654e5e2507b",
+        "description": "Perched high above the Danube river, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolizing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's storybook-like stone towers look across the winding Danube toward the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colourful evening sky, creating a dreamy, cinematic panorama.",
+        "maplink": "47.502151,19.034719"
+    },
+    {
         "fullstartdate": "202612050500",
         "date": "20261205",
         "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-CA0289941743_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-CA3933515001",
         "copyright": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
         "copyrightKeyword": "Sommaroy Norway",
-        "hsh": "37c872f3b03a051294688b90c9c52957",
-        "description": "Connected to the mainland by the narrow Sommarøy Bridge, the small island of Sommarøy offers a landscape that seems almost tropical at first glance, with white-sand beaches and remarkably clear turquoise waters. Yet this remote community lies well above the Arctic Circle on Norway’s northern coast, where nature shapes daily life through dramatic seasonal contrasts. During summer, the midnight sun bathes the region in continuous daylight for weeks, while winter brings long periods of darkness and ideal conditions for viewing the Northern Lights. Whether exploring nearby fjords, spotting Arctic wildlife or simply taking in the coastal scenery, visitors are rewarded with an unforgettable glimpse of Norway’s far north.",
-        "maplink": "69.623346,18.045599"
-    },
-    {
-        "fullstartdate": "202611280500",
-        "date": "20261128",
-        "url": "https://www.bing.com/th?id=OHR.VltavaPrague_EN-CA3635435343_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.VltavaPrague_EN-CA3635435343",
-        "copyright": "Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)",
-        "copyrightKeyword": "Prague bridges",
-        "hsh": "b8b43a329500777c2e2fd5a08b450628"
+        "hsh": "37c872f3b03a051294688b90c9c52957"
     }
 ]

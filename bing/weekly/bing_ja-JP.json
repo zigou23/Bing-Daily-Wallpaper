@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612061500",
+        "date": "20261207",
+        "url": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799",
+        "copyright": "モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)",
+        "copyrightKeyword": "モレーン湖 バンフ国立公園",
+        "hsh": "b20cc57f24821eb2fdda62f27970aa9d",
+        "description": "カナダのバンフ国立公園にあるモレーン湖は、ターコイズブルーの湖水と雄大な山々が美しい場所です。周囲には「テン・ピークス」と呼ばれる山々がそびえ、湖畔には針葉樹の森が広がっています。この湖の鮮やかな色の秘密は、氷河の雪解け水に含まれる細かな岩の粒です。水中に漂う粒が太陽の光を散乱させることで、湖が青緑色に輝いて見えるのです。湖畔の散策路からは、カナディアンロッキーの雄大な景色を楽しめます。",
+        "maplink": "51.322564,-116.18616"
+    },
+    {
         "fullstartdate": "202612051500",
         "date": "20261206",
         "url": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235",
         "copyright": "クイラング、トロッターニッシュ半島、スカイ島、スコットランド (© Matt Anderson Photography/Getty Images)",
         "copyrightKeyword": "クイラング スカイ島",
-        "hsh": "d0363322b3d2c5d5a9b92eae00d594ee",
-        "description": "スコットランドのスカイ島にあるクイラングは、長い年月をかけた地滑りによって生まれた不思議な景観で知られています。かつて重い溶岩の層が柔らかい岩の上に重なり、少しずつ海に向かって滑り落ちたことで、切り立った崖や独特の形をした岩が生まれました。驚くことに、今も地面は毎年数cmずつ動いているといわれています。緑豊かな丘と荒々しい岩山が織りなす景色は、スカイ島ならではの見どころです。",
-        "maplink": "57.655679,-6.277862"
-    },
-    {
-        "fullstartdate": "202611281500",
-        "date": "20261129",
-        "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932",
-        "copyright": "上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)",
-        "copyrightKeyword": "ソマロイ ノルウェー",
-        "hsh": "85dc78ef79c700464ebc90a2e100b1f8"
+        "hsh": "d0363322b3d2c5d5a9b92eae00d594ee"
     }
 ]
