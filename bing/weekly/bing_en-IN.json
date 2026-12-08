@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612071830",
+        "date": "20261208",
+        "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841",
+        "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+        "copyrightKeyword": "Finnish Lapland",
+        "hsh": "10c083a211db4c40bda6186668bc716f",
+        "description": "North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night sky spectacle happens when charged solar particles crash into gases in Earth's upper atmosphere and can be seen roughly 200 nights a year in this region. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe.",
+        "maplink": "67.783147,24.867787"
+    },
+    {
         "fullstartdate": "202612061830",
         "date": "20261207",
         "url": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-IN7975920153",
         "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
         "copyrightKeyword": "Antarctica Day",
-        "hsh": "9d37e14ed17daa671b707d329e2c66e5",
-        "description": "Who better to wish us a happy Antarctica Day than this waddle of emperor penguins, one of the frozen continent's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learned to adapt to Antarctica's inhospitable climate. The emperors' dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share – they huddle together in groups, shuffling around so each gets a turn in the centre, where it's warmest.",
-        "maplink": "-78.984829,75.491598"
-    },
-    {
-        "fullstartdate": "202611291830",
-        "date": "20261130",
-        "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-IN7608776732_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-IN7608776732",
-        "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
-        "copyrightKeyword": "The Quiraing Isle of Skye Scotland",
-        "hsh": "f034af9c8b73fb78c626b2938030df6c"
+        "hsh": "9d37e14ed17daa671b707d329e2c66e5"
     }
 ]

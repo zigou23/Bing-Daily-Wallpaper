@@ -1,5 +1,27 @@
 [
     {
+        "fullstartdate": "202612080500",
+        "date": "20261208",
+        "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-CA6249778300_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.LaplandTree_EN-CA6249778300",
+        "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+        "copyrightKeyword": "Levi Lapland Finland",
+        "hsh": "b9978ad631713c99f6a6e459c6837e8d",
+        "description": "North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night sky spectacle happens when charged solar particles crash into gases in Earth's upper atmosphere and can be seen roughly 200 nights a year in this region. Its snow-covered evergreen forests are also home to one of the season's most familiar symbols: the Christmas tree. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe.",
+        "maplink": "67.783147,24.867787"
+    },
+    {
+        "fullstartdate": "202612070500",
+        "date": "20261207",
+        "url": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-CA0511521920_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-CA0511521920",
+        "copyright": "Moraine Lake, Banff National Park (© sara_winter/Getty Images)",
+        "copyrightKeyword": "Moraine Lake Banff National Park",
+        "hsh": "7ecac3a902f30dcaac297366c87e95a4",
+        "description": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Its vivid turquoise waters are fed by glaciers and surrounded by the soaring summits of the Valley of the Ten Peaks. The lake's distinctive colour comes from fine rock particles carried in by glacial meltwater, which scatter the sunlight. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies. It's a scene shaped by ice, stone and time.",
+        "maplink": "51.322564,-116.18616"
+    },
+    {
         "fullstartdate": "202612060500",
         "date": "20261206",
         "url": "https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385_1920x1080.jpg",
@@ -61,28 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-CA9624004180",
         "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
         "copyrightKeyword": "Antarctica Day",
-        "hsh": "7c2fcb76c69a5083083f7737848fe5f4",
-        "description": "In the vast, frozen expanse of Antarctica, emperor penguins are among the continent's most remarkable and recognizable residents. Perfectly adapted to one of the harshest environments on Earth, they rely on dense feathers, insulating fat reserves and close-knit social behaviour to survive extreme cold. During the Antarctic winter, these birds gather in large groups, taking turns standing at the warmer centre of the huddle while others face the elements. Their survival is closely tied to the sea ice they use for breeding and raising their chicks, making them an important symbol of Antarctica's fragile ecosystem and the environmental changes affecting the polar regions.",
-        "maplink": "-78.984829,75.491598"
-    },
-    {
-        "fullstartdate": "202611300500",
-        "date": "20261130",
-        "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-CA9494783607_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-CA9494783607",
-        "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
-        "copyrightKeyword": "Isle of Skye Scotland",
-        "hsh": "e286ccbcff3395ff1c70349931b40eef",
-        "description": "On the northern edge of Scotland's Isle of Skye, the Quiraing showcases a landscape shaped by powerful geological forces over millions of years. Towering cliffs, rolling plateaus and rugged rock formations create one of the country's most dramatic vistas, drawing hikers, photographers and nature lovers from around the world. Formed when layers of volcanic rock gradually slipped over softer ground, the area remains in slow motion today, with parts of the landslide still shifting each year. Beyond its striking scenery, the Quiraing is steeped in local history and legend, while the surrounding Isle of Skye offers a rich mix of coastal views, ancient castles and picturesque villages set against some of Scotland's most spectacular natural scenery.",
-        "maplink": "57.655679,-6.277862"
-    },
-    {
-        "fullstartdate": "202611290500",
-        "date": "20261129",
-        "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-CA3933515001_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-CA3933515001",
-        "copyright": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
-        "copyrightKeyword": "Sommaroy Norway",
-        "hsh": "37c872f3b03a051294688b90c9c52957"
+        "hsh": "7c2fcb76c69a5083083f7737848fe5f4"
     }
 ]

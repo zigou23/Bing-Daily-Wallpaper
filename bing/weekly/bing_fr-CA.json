@@ -1,5 +1,27 @@
 [
     {
+        "fullstartdate": "202612080500",
+        "date": "20261208",
+        "url": "https://www.bing.com/th?id=OHR.LaplandTree_FR-CA0908659564_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.LaplandTree_FR-CA0908659564",
+        "copyright": "Forêt enneigée sous les aurores boréales, Levi, Laponie, Finlande (© Roberto Moiola/Getty Images)",
+        "copyrightKeyword": "forêt enneigée Laponie Finlande",
+        "hsh": "79adf04b18570e48ec74b4d501984f55",
+        "description": "Au nord du cercle polaire arctique, les longues nuits d’hiver de la Laponie finlandaise offrent un décor idéal pour admirer les aurores boréales. Ce phénomène lumineux se produit lorsque des particules chargées provenant du Soleil entrent en collision avec les gaz de la haute atmosphère terrestre. À Levi, de spectaculaires rubans verts illuminent le ciel au-dessus d’un sapin couvert de neige, créant un paysage féerique au cœur d’une forêt immaculée. Entre ciel scintillant et nature enneigée, cette scène semble tout droit sortie d’un conte nordique.",
+        "maplink": "67.783147,24.867787"
+    },
+    {
+        "fullstartdate": "202612070500",
+        "date": "20261207",
+        "url": "https://www.bing.com/th?id=OHR.BNPsunrise_FR-CA0662690993_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BNPsunrise_FR-CA0662690993",
+        "copyright": "Lac Moraine, parc national Banff, Canada (© sara_winter/Getty Images)",
+        "copyrightKeyword": "Lac Moraine parc national Banff",
+        "hsh": "3bcb3282696c035c352b22aab65266c9",
+        "description": "Niché au cœur des sommets escarpés du parc national de Banff, le lac Moraine est l’un des paysages de montagne les plus emblématiques du Canada. Ses eaux turquoise éclatantes, alimentées par la fonte des glaciers, sont entourées par les imposants sommets de la vallée des Dix Pics. Cette couleur caractéristique provient de fines particules rocheuses transportées par les eaux glaciaires, qui diffusent la lumière du soleil. Depuis les rives du lac, des forêts d’épinettes et de sapins encadrent le panorama, tandis que les sentiers de randonnée offrent des points de vue variés sur les Rocheuses canadiennes. Un décor spectaculaire façonné par la glace, la pierre et le temps.",
+        "maplink": "51.322564,-116.18616"
+    },
+    {
         "fullstartdate": "202612060500",
         "date": "20261206",
         "url": "https://www.bing.com/th?id=OHR.BlueDanube_FR-CA0497229895_1920x1080.jpg",
@@ -61,28 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-CA7931777936",
         "copyright": "Manchots empereurs, Terre de la Reine-Maud, Antarctique (© Stefan Christmann/Nature Picture Library)",
         "copyrightKeyword": "Antarctique",
-        "hsh": "565dd81878279587d02ed767fa5c5af9",
-        "description": "Dans l’immensité glacée de l’Antarctique, les manchots empereurs figurent parmi les espèces les plus emblématiques du continent. Parfaitement adaptés à l’un des environnements les plus hostiles de la planète, ils résistent au froid extrême grâce à leur plumage dense et à leurs importantes réserves de graisse. Très sociables, ils se regroupent en colonies serrées pour conserver leur chaleur, se relayant constamment afin que chacun profite à tour de rôle de la place la plus chaude au centre du groupe. Cette stratégie remarquable leur permet de survivre aux rigueurs polaires et d’élever leurs petits sur la banquise, un habitat essentiel à leur cycle de vie.",
-        "maplink": "-78.984829,75.491598"
-    },
-    {
-        "fullstartdate": "202611300500",
-        "date": "20261130",
-        "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_FR-CA9103332203_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.QuiraingSkye_FR-CA9103332203",
-        "copyright": "Le Quiraing, Trotternish, île de Skye, Écosse (© Matt Anderson Photography/Getty Images)",
-        "copyrightKeyword": "Skye Écosse",
-        "hsh": "e5bf2966c859fd1c3ac0a81043dbf086",
-        "description": "Dominant la péninsule de Trotternish sur l’île de Skye, le Quiraing présente un paysage spectaculaire façonné par d’anciens glissements de terrain. Falaises abruptes, formations rocheuses étonnantes et vallées verdoyantes composent ce décor unique, modelé par les forces géologiques pendant des milliers d’années. Bien que le terrain soit encore lentement en mouvement aujourd’hui, il attire randonneurs et photographes venus admirer ses panoramas grandioses. Par temps clair, les sentiers offrent des vues remarquables sur la côte écossaise, tandis que la lumière changeante des Highlands met en valeur les reliefs tourmentés de cette merveille naturelle, souvent considérée comme l’un des paysages les plus emblématiques d’Écosse.",
-        "maplink": "57.655679,-6.277862"
-    },
-    {
-        "fullstartdate": "202611290500",
-        "date": "20261129",
-        "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_FR-CA8921166014_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.SommaroyBridge_FR-CA8921166014",
-        "copyright": "Pont de Sommarøy vu du ciel, Tromsø, Norvège (© Roberto Moiola/Sysaworld/Getty Images)",
-        "copyrightKeyword": "Sommaroy Norvège",
-        "hsh": "d54ac4cb07d4364d5a9cbc8452c551a5"
+        "hsh": "565dd81878279587d02ed767fa5c5af9"
     }
 ]
