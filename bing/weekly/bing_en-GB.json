@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612090000",
+        "date": "20261210",
+        "url": "https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131",
+        "copyright": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
+        "copyrightKeyword": "Temple of Apollo Antalya",
+        "hsh": "abb25cf130d5d0a5dc602eee3f331d2b",
+        "description": "On Türkiye's Mediterranean coast, in the ancient city of Side near Antalya, the Temple of Apollo has stood for nearly 2,000 years. Once part of the Greco-Roman settlement of Side, its surviving columns and ruins stand today as a striking reminder of the civilisations that shaped this historic port city. Built around 150 CE and dedicated to Apollo, the god of music, harmony and light, the Roman temple remains one of the area's most notable historic attractions. In today's image, centuries-old stone glows beneath golden lights and a dusky blue sky, creating a moody meeting of past and present.",
+        "maplink": "36.763991,31.386588"
+    },
+    {
         "fullstartdate": "202612080000",
         "date": "20261209",
         "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_EN-GB2954604986",
         "copyright": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)",
         "copyrightKeyword": "valletta malta",
-        "hsh": "12f66e977b93aebfd36e5ad1e59a286f",
-        "description": "The fortress city of Valletta towers above the coast of Malta, surrounded by imposing walls rising out of the Mediterranean Sea. Founded in 1566, a year after the island was besieged by the Ottoman Empire, it was built by the ruling Knights of the Order of St John to ward off future invasions.",
-        "maplink": "35.898866,14.512414"
-    },
-    {
-        "fullstartdate": "202612010000",
-        "date": "20261202",
-        "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369",
-        "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
-        "copyrightKeyword": "Antarctica Day",
-        "hsh": "677f179b1a377a7e493bf22c63017c0d"
+        "hsh": "12f66e977b93aebfd36e5ad1e59a286f"
     }
 ]

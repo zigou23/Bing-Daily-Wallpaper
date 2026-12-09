@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612081500",
+        "date": "20261209",
+        "url": "https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571",
+        "copyright": "アポロン神殿、シデ、アンタルヤ、トルコ (© ozgurdonmaz/Getty Images)",
+        "copyrightKeyword": "シデ アポロン神殿",
+        "hsh": "22c5f867cce06331dbde602f844d9c01",
+        "description": "トルコ南部の地中海沿岸にあるシデには、古代ローマ時代のアポロン神殿が残っています。紀元150年ごろに建てられたこの神殿は、音楽や光をつかさどる神アポロンに捧げられたものです。夕暮れには、歴史を感じさせる石柱が黄金色に照らされ、青く染まる空との美しいコントラストを見せてくれます。",
+        "maplink": "36.763991,31.386588"
+    },
+    {
         "fullstartdate": "202612071500",
         "date": "20261208",
         "url": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601",
         "copyright": "歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images)",
         "copyrightKeyword": "バレッタ マルタ",
-        "hsh": "1bd9299bd114b93be3a5103eaa802289",
-        "description": "地中海に浮かぶマルタの首都バレッタは、高い城壁に囲まれた歴史ある街です。1566年、オスマン帝国の侵攻に備え、聖ヨハネ騎士団によって築かれました。地元で採れる石灰岩で造られた建物は、太陽の光を浴びると蜂蜜色に輝きます。街全体が世界遺産に登録されており、写真でひときわ目を引く大きなドームは、カルメル山の聖母教会のものです。",
-        "maplink": "35.898866,14.512414"
-    },
-    {
-        "fullstartdate": "202611301500",
-        "date": "20261201",
-        "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191",
-        "copyright": "コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library)",
-        "copyrightKeyword": "コウテイペンギン",
-        "hsh": "9c419b47cf44ee84f9bd31bf805c8ee6"
+        "hsh": "1bd9299bd114b93be3a5103eaa802289"
     }
 ]

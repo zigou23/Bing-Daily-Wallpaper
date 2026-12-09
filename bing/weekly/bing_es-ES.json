@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612082300",
+        "date": "20261209",
+        "url": "https://www.bing.com/th?id=OHR.TempleApollo_ES-ES9355754058_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.TempleApollo_ES-ES9355754058",
+        "copyright": "Templo de Apolo en Side, Antalya, Turquía (© ozgurdonmaz/Getty Images)",
+        "copyrightKeyword": "Templo de Apolo Antalya",
+        "hsh": "c37714438e4b1e2ddb6b269c16610609",
+        "description": "En la costa mediterránea de Antalya, en Turquía, el antiguo templo de Apolo recibe visitantes desde hace casi 2000 años. Antaño parte del asentamiento grecorromano de Side, el templo conserva columnas y ruinas que son hoy un impresionante recordatorio de las civilizaciones que dieron forma a esta ciudad portuaria. Construido hacia el año 150 d. C. y dedicado al dios de la música, la armonía y la luz, el templo romano sigue siendo una de las atracciones históricas más notables de la zona. En la imagen de hoy, piedras centenarias resplandecen bajo luces doradas y un cielo azul crepuscular, en un evocador encuentro entre pasado y presente.",
+        "maplink": "36.763991,31.386588"
+    },
+    {
         "fullstartdate": "202612072300",
         "date": "20261208",
         "url": "https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_ES-ES7433688038",
         "copyright": "La ciudad histórica de La Valeta, Malta (© RudyBalasko/Getty Images)",
         "copyrightKeyword": "valletta malta",
-        "hsh": "8e5349283d1584a6a7ca680072431653",
-        "description": "La ciudad fortificada de La Valeta se alza sobre la costa de Malta, rodeada de imponentes murallas que emergen del mar Mediterráneo.Fundada en 1566, un año después de que la nación insular sufriera el asedio del Imperio otomano, fue construida por los caballeros de la Orden de San Juan, que gobernaban la isla, para disuadir futuras invasiones.",
-        "maplink": "35.898866,14.512414"
-    },
-    {
-        "fullstartdate": "202611302300",
-        "date": "20261201",
-        "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ES-ES7170202449_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ES-ES7170202449",
-        "copyright": "Pingüinos emperador, Tierra de la Reina Maud, Antártida (© Stefan Christmann/Nature Picture Library)",
-        "copyrightKeyword": "Día de la Antártida",
-        "hsh": "82b0c1fe03a363c4465766b17cf4a49a"
+        "hsh": "8e5349283d1584a6a7ca680072431653"
     }
 ]
