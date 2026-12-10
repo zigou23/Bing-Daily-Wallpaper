@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612092300",
+        "date": "20261210",
+        "url": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329",
+        "copyright": "Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)",
+        "copyrightKeyword": "Damhirsch",
+        "hsh": "c1da6b4179e21c2b1eb7e0b13b8691ab",
+        "description": "Versteckt in den Wäldern im Nordwesten Englands taucht auf dem heutigen Bild ein Damhirsch auf; sein Atem ist sichtbar, während goldenes Sonnenlicht zwischen den Bäumen hindurchströmt und seinen morgendlichen Spaziergang in eine märchenhafte Szene verwandelt. Damhirsche sind leicht an ihrem anmutigen Körperbau und ihrem charakteristischen Geweih zu erkennen, das bei ausgewachsenen Männchen eine breite und abgeflachte Form annimmt. Die Farbe ihres Fellkleids kann variieren, vom bekannten fleckigen Kastanienbraun bis hin zu deutlich dunkleren oder fast weißen Farbtönen. Seit Jahrhunderten streifen Damhirsche frei durch die Landschaft und sind ein vertrauter Anblick in britischen Wäldern, Wiesen und Parks.",
+        "maplink": "53.238113,-2.534574"
+    },
+    {
         "fullstartdate": "202612082300",
         "date": "20261209",
         "url": "https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952",
         "copyright": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)",
         "copyrightKeyword": "Ranthambore-Nationalpark",
-        "hsh": "625cb077e0de2fd4cbbedfb489fc3cc2",
-        "description": "Tief im Inneren des Ranthambore-Nationalparks schlagen indische Banyanbäume Wurzeln. Während andere Bäume aus der Erde wachsen, keimen die Samen der Banyanbäume auf Ästen, Gebäuden oder Ruinen, wo sie von vorbeifliegenden Vögeln fallen gelassen wurden. Von dort aus senken sich ihre Luftwurzeln zum Boden hinab und verdicken sich langsam zu Stämmen, die die Äste stützen. So können sich die Feigenbäume über riesige Flächen ausbreiten, Wildtieren Früchte und Schutz bieten und den Menschen willkommenen Schatten spenden.",
-        "maplink": "27.304257,76.582332"
-    },
-    {
-        "fullstartdate": "202612012300",
-        "date": "20261202",
-        "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758",
-        "copyright": "Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images)",
-        "copyrightKeyword": "Valletta, Malta",
-        "hsh": "fb942fddb1fd198ef13af24c836cf663"
+        "hsh": "625cb077e0de2fd4cbbedfb489fc3cc2"
     }
 ]
