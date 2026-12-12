@@ -1,5 +1,15 @@
 [
     {
+        "fullstartdate": "202612112300",
+        "date": "20261212",
+        "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591",
+        "copyright": "Poinsettia, l’étoile de Noël (© egiadone/Getty Images)",
+        "copyrightKeyword": "Poinsettia",
+        "hsh": "4a43cc05b228452f4b873605e7c048a5",
+        "description": "Est-ce le cœur d'une immense fleur rouge ? Effet assuré. Les pétales rouges du poinsettia sont en réalité des feuilles appelées bractées, qui entourent les minuscules fleurs situées au centre. Originaire du Mexique et d’Amérique centrale, le poinsettia est arrivé chez nous grâce au diplomate et botaniste américain Joel Roberts Poinsett, qui en a rapporté des boutures en Caroline du Sud, et qui lui a donné son nom. Au Mexique, on l’appelle aussi « flor de Nochebuena », ou « fleur de la veille de Noël ». Le poinsettia revêt alors sa plus belle parure de teintes festives de rouge et de vert."
+    },
+    {
         "fullstartdate": "202612102300",
         "date": "20261211",
         "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_1920x1080.jpg",
@@ -72,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SanibelMangroves_FR-FR5951256915",
         "copyright": "Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)",
         "copyrightKeyword": "canal dans mangrove bowman's beach sanibel",
-        "hsh": "3ca1036e27e2046cac1e46abe41677fc",
-        "description": "Près de la plage de Bowman, ce canal paisible serpente à travers la mangrove. Sa végétation dense favorise la stabilisation du rivage et filtre l'eau qui s’écoule. Son système racinaire complexe offre un habitat précieux aux poissons, aux alligators et, parfois, aux lamantins, tout en protégeant les côtes de l'érosion, des vagues et des tempêtes. Les branches au-dessus de l'eau abritent des oiseaux tels que des balbuzards, des hérons et des aigrettes. Sur l'image, le canal reflète des nuances de rose, de violet et de bleu qui colorent le ciel, offrant une vision sereine du littoral de la Floride.",
-        "maplink": "26.459567,-82.156509"
-    },
-    {
-        "fullstartdate": "202612032300",
-        "date": "20261204",
-        "url": "https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865",
-        "copyright": "Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
-        "copyrightKeyword": "Journée internationale du guépard",
-        "hsh": "eb736fe638d833a273a4483f0adc51b4"
+        "hsh": "3ca1036e27e2046cac1e46abe41677fc"
     }
 ]

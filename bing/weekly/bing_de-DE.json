@@ -1,5 +1,15 @@
 [
     {
+        "fullstartdate": "202612112300",
+        "date": "20261212",
+        "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314",
+        "copyright": "Weihnachtsstern (© egiadone/Getty Images)",
+        "copyrightKeyword": "Weihnachtsstern Pflanze",
+        "hsh": "c400d7a358a7ad2f8d25db4476290de3",
+        "description": "Die farbenfrohe Topfpflanze auf dem heutigen Foto ist nicht ganz das, was sie zu sein scheint. Die leuchtend roten Blütenblätter des Weihnachtssterns sind in Wirklichkeit sogenannte Brakteolen, oder auch Hochblätter, die die eigentlichen winzigen Blüten in der Mitte umgeben."
+    },
+    {
         "fullstartdate": "202612102300",
         "date": "20261211",
         "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_1920x1080.jpg",
@@ -72,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.SanibelMangroves_DE-DE2071542938",
         "copyright": "Bowman’s Beach Mangrovenkanal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)",
         "copyrightKeyword": "Bowmans Beach Mangrovenkanal, Sanibel Island, Florida",
-        "hsh": "814dbd56dbeaeb31736bf324c97078f9",
-        "description": "Am Bowman’s Beach schlängelt sich ein ruhiger Kanal durch eine üppige Küstenlandschaft. Mangroven gedeihen am Ufer, stabilisieren die Küstenlinie und filtern das Wasser. Ihr komplexes Wurzelsystem schafft einen wertvollen Lebensraum für Fische, Alligatoren und gelegentlich auch Manatis und schützt gleichzeitig die Küsten vor Erosion, hohen Wellen und Sturmfluten. In ihren überhängenden Ästen nisten Vögel wie Fischadler, Reiher und Silberreiher. Auf dem heutigen Bild spiegelt der stille Kanal ein Farbenspiel aus Rosa, Violett und Blau am Himmel wider und schafft so einen ruhigen und farbenfrohen Blick auf die Küste Floridas.",
-        "maplink": "26.459567,-82.156509"
-    },
-    {
-        "fullstartdate": "202612032300",
-        "date": "20261204",
-        "url": "https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439",
-        "copyright": "Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library)",
-        "copyrightKeyword": "Internationaler Tag des Geparden",
-        "hsh": "80211b840569078bb4e2a5294cb9c570"
+        "hsh": "814dbd56dbeaeb31736bf324c97078f9"
     }
 ]
