@@ -1,5 +1,15 @@
 [
     {
+        "fullstartdate": "202612140500",
+        "date": "20261214",
+        "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370",
+        "copyright": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)",
+        "copyrightKeyword": "redpoll",
+        "hsh": "25ee307b49c2189a51c0fdccb411ef4b",
+        "description": "Perched on an alder branch in a winter landscape, a common redpoll searches for seeds among the frost-covered stems. These small finches are familiar visitors across Canada during some winters, especially when food supplies become scarce farther north and large flocks move southward in search of nourishment. They are among the many species counted during the annual Audubon Christmas Bird Count, one of the world's longest-running community science projects. Since 1900, volunteers across the Americas have recorded the birds they see and hear each winter, helping researchers track population trends, migration patterns and the health of bird species across the continent."
+    },
+    {
         "fullstartdate": "202612130500",
         "date": "20261213",
         "url": "https://www.bing.com/th?id=OHR.FourGait_EN-CA3451376310_1920x1080.jpg",
@@ -70,17 +80,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-CA0511521920",
         "copyright": "Moraine Lake, Banff National Park (© sara_winter/Getty Images)",
         "copyrightKeyword": "Moraine Lake Banff National Park",
-        "hsh": "7ecac3a902f30dcaac297366c87e95a4",
-        "description": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Its vivid turquoise waters are fed by glaciers and surrounded by the soaring summits of the Valley of the Ten Peaks. The lake's distinctive colour comes from fine rock particles carried in by glacial meltwater, which scatter the sunlight. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies. It's a scene shaped by ice, stone and time.",
-        "maplink": "51.322564,-116.18616"
-    },
-    {
-        "fullstartdate": "202612060500",
-        "date": "20261206",
-        "url": "https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385",
-        "copyright": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
-        "copyrightKeyword": "fishermans bastion",
-        "hsh": "61d94af1af528710f1ccb654e5e2507b"
+        "hsh": "7ecac3a902f30dcaac297366c87e95a4"
     }
 ]
