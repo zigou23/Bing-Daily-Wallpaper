@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612150000",
+        "date": "20261216",
+        "url": "https://www.bing.com/th?id=OHR.BlackForest_EN-GB4434009711_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BlackForest_EN-GB4434009711",
+        "copyright": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
+        "copyrightKeyword": "Ravenna Gorge Christmas Market",
+        "hsh": "a3aae93fe61efdc15fe4708ffe842a0c",
+        "description": "While many Christmas markets favour town squares lined with shops and churches, the market pictured here embraces the steep, wooded hills of the Ravenna Gorge in Baden-Württemberg, south-west Germany. Huddled beneath the arches of a towering viaduct in the heart of the Black Forest, this small market features stallholders selling wooden toys, cuckoo clocks and other local crafts. Food lovers can follow their noses to stalls packed with Black Forest delicacies to warm themselves up, washed down with mulled wine, hot chocolate or warm spiced apple juice. To complete the festive scene, the arches of the Ravenna Bridge light up in different colours after dark, while train whistles echo through the gorge, announcing their arrival before they rumble overhead.",
+        "maplink": "47.917423,8.074422"
+    },
+    {
         "fullstartdate": "202612140000",
         "date": "20261215",
         "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584_1920x1080.jpg",
@@ -69,17 +80,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888",
         "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
         "copyrightKeyword": "Finnish Lapland",
-        "hsh": "2e8720bad6a53c894873bd52d0eb4512",
-        "description": "North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night-sky spectacle occurs when charged solar particles collide with gases in the Earth's upper atmosphere and can be seen on roughly 200 nights a year in this region. Its snow-covered evergreen forests are also home to one of Christmas's most familiar symbols: the Christmas tree. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe – a fitting sight in the run-up to Christmas.",
-        "maplink": "67.783147,24.867787"
-    },
-    {
-        "fullstartdate": "202612070000",
-        "date": "20261208",
-        "url": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-GB4709270627_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-GB4709270627",
-        "copyright": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
-        "copyrightKeyword": "Moraine Lake Banff National Park",
-        "hsh": "5ba3a56ba2632c98d2c30c5c8e56c2c9"
+        "hsh": "2e8720bad6a53c894873bd52d0eb4512"
     }
 ]

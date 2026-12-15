@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612150500",
+        "date": "20261215",
+        "url": "https://www.bing.com/th?id=OHR.BlackForest_FR-CA7047805904_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BlackForest_FR-CA7047805904",
+        "copyright": "Marché de Noël dans les gorges de Ravenna, en Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)",
+        "copyrightKeyword": "Gorges Ravenna Marché Noël",
+        "hsh": "ee4b0ef4e2dbab60750e7e5794618b29",
+        "description": "Contrairement à de nombreux marchés de Noël installés sur les places des villes, celui des gorges de Ravenna se niche au cœur des collines boisées du Bade-Wurtemberg, dans le sud-ouest de l’Allemagne. Blotti sous les arches du majestueux viaduc de Ravenna, en pleine Forêt-Noire, il réunit des artisans proposant jouets en bois, coucous et autres créations locales. Les visiteurs peuvent aussi savourer les spécialités régionales accompagnées de vin chaud, de chocolat chaud ou de cidre. À la tombée de la nuit, les arches du viaduc s’illuminent de couleurs changeantes, tandis que le sifflement des trains résonne dans la gorge avant leur passage au-dessus de cette scène féerique.",
+        "maplink": "47.917423,8.074422"
+    },
+    {
         "fullstartdate": "202612140500",
         "date": "20261214",
         "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-CA6853780943_1920x1080.jpg",
@@ -69,17 +80,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.LaplandTree_FR-CA0908659564",
         "copyright": "Forêt enneigée sous les aurores boréales, Levi, Laponie, Finlande (© Roberto Moiola/Getty Images)",
         "copyrightKeyword": "forêt enneigée Laponie Finlande",
-        "hsh": "79adf04b18570e48ec74b4d501984f55",
-        "description": "Au nord du cercle polaire arctique, les longues nuits d’hiver de la Laponie finlandaise offrent un décor idéal pour admirer les aurores boréales. Ce phénomène lumineux se produit lorsque des particules chargées provenant du Soleil entrent en collision avec les gaz de la haute atmosphère terrestre. À Levi, de spectaculaires rubans verts illuminent le ciel au-dessus d’un sapin couvert de neige, créant un paysage féerique au cœur d’une forêt immaculée. Entre ciel scintillant et nature enneigée, cette scène semble tout droit sortie d’un conte nordique.",
-        "maplink": "67.783147,24.867787"
-    },
-    {
-        "fullstartdate": "202612070500",
-        "date": "20261207",
-        "url": "https://www.bing.com/th?id=OHR.BNPsunrise_FR-CA0662690993_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.BNPsunrise_FR-CA0662690993",
-        "copyright": "Lac Moraine, parc national Banff, Canada (© sara_winter/Getty Images)",
-        "copyrightKeyword": "Lac Moraine parc national Banff",
-        "hsh": "3bcb3282696c035c352b22aab65266c9"
+        "hsh": "79adf04b18570e48ec74b4d501984f55"
     }
 ]
