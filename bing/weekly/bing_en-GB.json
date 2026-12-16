@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612160000",
+        "date": "20261217",
+        "url": "https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229",
+        "copyright": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
+        "copyrightKeyword": "Pokljuka",
+        "hsh": "6b33c4c862f8c58acc282465350be121",
+        "description": "At the south-east edge of the Alps, Mount Triglav rises to 2,864 metres, making it the highest point in Slovenia. Climbing this national icon is a rite of passage in a country where hiking and mountaineering are considered part of its heritage. Pictured here is the Triglav massif, towering above the sprawling spruce forests of Pokljuka, a high plateau stretching across this section of the Julian Alps. More than half of Slovenia is covered by forest.",
+        "maplink": "46.361637,14.029953"
+    },
+    {
         "fullstartdate": "202612150000",
         "date": "20261216",
         "url": "https://www.bing.com/th?id=OHR.BlackForest_EN-GB4434009711_1920x1080.jpg",
@@ -69,17 +80,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131",
         "copyright": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
         "copyrightKeyword": "Temple of Apollo Antalya",
-        "hsh": "abb25cf130d5d0a5dc602eee3f331d2b",
-        "description": "On Türkiye's Mediterranean coast, in the ancient city of Side near Antalya, the Temple of Apollo has stood for nearly 2,000 years. Once part of the Greco-Roman settlement of Side, its surviving columns and ruins stand today as a striking reminder of the civilisations that shaped this historic port city. Built around 150 CE and dedicated to Apollo, the god of music, harmony and light, the Roman temple remains one of the area's most notable historic attractions. In today's image, centuries-old stone glows beneath golden lights and a dusky blue sky, creating a moody meeting of past and present.",
-        "maplink": "36.763991,31.386588"
-    },
-    {
-        "fullstartdate": "202612080000",
-        "date": "20261209",
-        "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888",
-        "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
-        "copyrightKeyword": "Finnish Lapland",
-        "hsh": "2e8720bad6a53c894873bd52d0eb4512"
+        "hsh": "abb25cf130d5d0a5dc602eee3f331d2b"
     }
 ]
