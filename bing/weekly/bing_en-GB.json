@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612170000",
+        "date": "20261218",
+        "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-GB9947420568_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-GB9947420568",
+        "copyright": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+        "copyrightKeyword": "Tadami Line Japan",
+        "hsh": "f0e6a03c45d7a86ba8d6c0a35d4b9077",
+        "description": "Welcome to one of Japan's snowiest regions, where this little train carries passengers along 135 kilometres of rugged mountain scenery. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into neighbouring Niigata Prefecture, on Honshu, Japan's largest island.",
+        "maplink": "37.479124,139.672089"
+    },
+    {
         "fullstartdate": "202612160000",
         "date": "20261217",
         "url": "https://www.bing.com/th?id=OHR.Pokljuka_EN-GB4286241229_1920x1080.jpg",
@@ -69,17 +80,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-GB5784541522",
         "copyright": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
         "copyrightKeyword": "fallow deer",
-        "hsh": "612acd168be0b7d1d55401be4636452e",
-        "description": "Tucked among the woodlands of north-west England, a fallow deer steps into view in today's image, its breath visible as golden sunlight streams between the trees, casting an enchanting glow over its morning stroll. Fallow deer are easily recognised by their graceful build and distinctive antlers, which develop into a broad, flattened shape in mature males. Their coats can vary in colour, from the familiar speckled chestnut to much darker or almost white shades. With a long history in Britain, fallow deer are now a familiar sight roaming freely through woodlands, grasslands and parks across the country.",
-        "maplink": "53.238113,-2.534574"
-    },
-    {
-        "fullstartdate": "202612090000",
-        "date": "20261210",
-        "url": "https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131",
-        "copyright": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
-        "copyrightKeyword": "Temple of Apollo Antalya",
-        "hsh": "abb25cf130d5d0a5dc602eee3f331d2b"
+        "hsh": "612acd168be0b7d1d55401be4636452e"
     }
 ]
