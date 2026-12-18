@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612172300",
+        "date": "20261218",
+        "url": "https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553",
+        "copyright": "Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)",
+        "copyrightKeyword": "Porto Venere, La Spezia, Italien",
+        "hsh": "f80ab1463a64758a951ea8bb821d2889",
+        "description": "An der Nordwestküste Italiens erstrahlen die farbenfrohen Häuser von Porto Venere auf dem heutigen Bild im festlichen Lichterglanz. Die Kirche San Pietro blickt hinaus auf das Ligurische Meer, das mittelalterliche Castello Doria thront über dem Dorf und die Lichter der Stadt spiegeln sich im Hafen zwischen den kleinen Booten wider. Porto Venere liegt am „Golf der Dichter“, benannt nach den Schriftstellern und Künstlern, die sich immer wieder von diesem malerischen Küstenabschnitt inspirieren ließen. Das Mittelmeer bestimmt seit Jahrhunderten das Leben im Küstendorf, in dem Natur und maritime Kultur eng verbunden sind. Im Dezember verleiht die Adventszeit der Küste einen besonders funkelnden Glanz.",
+        "maplink": "44.051396,9.837082"
+    },
+    {
         "fullstartdate": "202612162300",
         "date": "20261217",
         "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_1920x1080.jpg",
@@ -69,17 +80,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070",
         "copyright": "Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images)",
         "copyrightKeyword": "Internationaler Tag der Berge",
-        "hsh": "14d806bd2c07417a11feadd34e43fbcd",
-        "description": "Willkommen im Himalaya, Heimat der höchsten Gipfel der Welt und von mehr als 50 Millionen Menschen. Die Bergkette erstreckt sich über eine Länge von rund 2.400 Kilometern durch fünf Länder und reicht vom tropischen Klima der Ausläufer bis hin zu den unwirtlichen, vereisten Gipfeln des Everest und des K2. Dieses eindrucksvolle Gebirge ist zudem die Quelle großer Flüsse und Tausender Gletscher. Doch durch den Klimawandel schmelzen diese Gletscher und die Gletscherseen werden zunehmend instabil, was neue Gefahren für die Bewohner der Region mit sich bringt.",
-        "maplink": "30.489223,79.205186"
-    },
-    {
-        "fullstartdate": "202612092300",
-        "date": "20261210",
-        "url": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329",
-        "copyright": "Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)",
-        "copyrightKeyword": "Damhirsch",
-        "hsh": "c1da6b4179e21c2b1eb7e0b13b8691ab"
+        "hsh": "14d806bd2c07417a11feadd34e43fbcd"
     }
 ]
