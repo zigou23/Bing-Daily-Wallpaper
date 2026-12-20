@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612200000",
+        "date": "20261221",
+        "url": "https://www.bing.com/th?id=OHR.Hamnoy_EN-GB4018996810_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.Hamnoy_EN-GB4018996810",
+        "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
+        "copyrightKeyword": "Hamnoy Norway",
+        "hsh": "26d28fde9b7c898cb65b8be35ec1a916",
+        "description": "Green ribbons of light dance above Norway's Lofoten Islands, illuminating the fishing village of Hamnøy among snow-covered peaks and dark coastal waters. Traditional fishing cabins, known as rorbuer, light up the shoreline in today's image, reflecting a way of life shaped over centuries by the region's fishing heritage. Around the winter solstice, the islands experience polar night, when the sun remains below the horizon for several weeks. While the Northern Lights may appear in the night sky, hours of soft twilight also glow across the landscape in shades of blue, pink, orange and purple. Beneath the steep mountains and colourful aurora, the fishing village reflects the enduring connection between the communities of the Lofoten Islands and the sea.",
+        "maplink": "67.946083,13.132594"
+    },
+    {
         "fullstartdate": "202612190000",
         "date": "20261220",
         "url": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-GB1188226248_1920x1080.jpg",
@@ -71,16 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.FourGait_EN-GB6155029168",
         "copyright": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
         "copyrightKeyword": "Icelandic horses",
-        "hsh": "32c48c9161d43b84ff97ed48e51bbe53",
-        "description": "As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys."
-    },
-    {
-        "fullstartdate": "202612120000",
-        "date": "20261213",
-        "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987",
-        "copyright": "Poinsettia plant (© egiadone/Getty Images)",
-        "copyrightKeyword": "Poinsettia",
-        "hsh": "c63826c0b7f72331b28b536ae57e95b3"
+        "hsh": "32c48c9161d43b84ff97ed48e51bbe53"
     }
 ]

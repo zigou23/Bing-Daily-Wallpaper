@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612190500",
+        "date": "20261219",
+        "url": "https://www.bing.com/th?id=OHR.Ailuropoda_FR-CA8126392444_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.Ailuropoda_FR-CA8126392444",
+        "copyright": "Deux pandas géants grimpant à un arbre, Sichuan, Chine (© Juan Carlos Munoz/Minden)",
+        "copyrightKeyword": "pandas géants",
+        "hsh": "0789144276e16007e9ffa0e5325ef2f9",
+        "description": "Dans ce paysage hivernal du Sichuan, deux pandas géants se détachent sur la neige de leur célèbre pelage noir et blanc. Pendant longtemps, leur place dans l’arbre généalogique des mammifères a intrigué les scientifiques. Certaines de leurs caractéristiques rappelaient les ratons laveurs, mais les analyses génétiques ont confirmé qu’ils appartiennent bien à la famille des ours, aux côtés des ours polaires, bruns et noirs. Contrairement à plusieurs de leurs cousins, les pandas n’hibernent pas et restent actifs toute l’année. Originaires des forêts montagneuses du centre de la Chine, ils sont aussi d’excellents grimpeurs, utilisant leurs membres puissants et leurs griffes acérées pour se déplacer avec aisance dans les arbres.",
+        "maplink": "30.625261,102.697029"
+    },
+    {
         "fullstartdate": "202612180500",
         "date": "20261218",
         "url": "https://www.bing.com/th?id=OHR.PortoVenere_FR-CA7879118905_1920x1080.jpg",
@@ -70,16 +81,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-CA6447056355",
         "copyright": "Poinsettia (© egiadone/Getty Images)",
         "copyrightKeyword": "Poinsettia",
-        "hsh": "c590e8ab09a40a476de5c86b1563b978",
-        "description": "On pourrait croire observer le cœur d’une immense fleur rouge, mais le poinsettia n’est pas tout à fait ce qu’il semble être. Ses éclatantes « pétales » rouges sont en réalité des feuilles modifiées appelées bractées, qui entourent les véritables fleurs, de petites structures regroupées au centre. Originaire du Mexique et de l’Amérique centrale, le poinsettia est devenu un symbole incontournable des Fêtes grâce à ses couleurs rouge et verte et à sa floraison hivernale. Introduit aux États-Unis en 1828 par le diplomate et botaniste Joel Roberts Poinsett, dont il porte le nom, il est encore aujourd’hui étroitement associé aux célébrations de fin d’année."
-    },
-    {
-        "fullstartdate": "202612110500",
-        "date": "20261211",
-        "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_FR-CA6286941543_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.ChoptaTrek_FR-CA6286941543",
-        "copyright": "Vue panoramique des sommets de l’Himalaya depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images)",
-        "copyrightKeyword": "Journée internationale montagne",
-        "hsh": "c434da2e7aae7352876246bc80aa9996"
+        "hsh": "c590e8ab09a40a476de5c86b1563b978"
     }
 ]
