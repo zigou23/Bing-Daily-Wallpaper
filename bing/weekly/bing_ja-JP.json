@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612201500",
+        "date": "20261221",
+        "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765",
+        "copyright": "北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)",
+        "copyrightKeyword": "冬至",
+        "hsh": "abc0937eeee304085e0a7d8ba3b00618",
+        "description": "北京の頤和園にある十七孔橋は、清の時代の1750年に造られた、昆明湖に架かる美しい石橋です。全長約150mの橋には17のアーチがあり、欄干にはたくさんの石造りの獅子が並んでいます。獅子たちは魔よけの意味を持ち、それぞれ違った表情や姿を見せています。冬至のころには、夕日が橋のアーチを通り抜け、内側を黄金色に照らす「金光穿洞」という現象が見られます。",
+        "maplink": "39.990751,116.277727"
+    },
+    {
         "fullstartdate": "202612191500",
         "date": "20261220",
         "url": "https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_1920x1080.jpg",
@@ -72,16 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913",
         "copyright": "吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク (© Marie Read/Minden Pictures)",
         "copyrightKeyword": "ベニヒワ",
-        "hsh": "f1e75b23b0125e8128c1eda8c6c55f75",
-        "description": "雪の舞う冬の森に彩りを添えるように、ベニヒワがハンノキの枝にとまって餌を探しています。北の地域で餌が少なくなる年には、カナダやアメリカ北部に大きな群れでやって来ます。庭先の餌台に姿を見せることもあり、冬の野鳥観察で出会える小さな訪問者です。こうした野鳥の観察記録は、鳥の数や渡りの変化を知る手がかりにもなっています。"
-    },
-    {
-        "fullstartdate": "202612121500",
-        "date": "20261213",
-        "url": "https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182",
-        "copyright": "夕暮れのアイスランドホース (© Jude Limage/Getty Images)",
-        "copyrightKeyword": "アイスランドホース",
-        "hsh": "84d821a42b01a7315ddfdbe651323e75"
+        "hsh": "f1e75b23b0125e8128c1eda8c6c55f75"
     }
 ]

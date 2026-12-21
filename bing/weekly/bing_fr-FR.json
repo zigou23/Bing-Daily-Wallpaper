@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612202300",
+        "date": "20261221",
+        "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_FR-FR8827147750_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.KunmingSolstice_FR-FR8827147750",
+        "copyright": "Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine  (© bingdian/Getty Images)",
+        "copyrightKeyword": "solstice d'hiver",
+        "hsh": "5d987b119193f10a44063956e3bf4601",
+        "description": "Construit en 1750 sous la dynastie Qing, le pont aux Dix-sept arches du Palais d’été de Beijing relie l’île de Nanhu, site touristique très prisé, à la rive est du lac Kunming. Les piliers en marbre blanc répartis le long du pont sont ornés de lions de pierre. Certains semblent monter la garde tandis que d’autres semblent jouer à cache-cache, mais tous ont été érigés comme symboles protecteurs destinés à éloigner les mauvais esprits.",
+        "maplink": "39.990751,116.277727"
+    },
+    {
         "fullstartdate": "202612192300",
         "date": "20261220",
         "url": "https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_1920x1080.jpg",
@@ -72,16 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926",
         "copyright": "Sizerin flammé lors d’une tempête de neige à New York, États-Unis (© Marie Read/Minden Pictures)",
         "copyrightKeyword": "sizerin flammé",
-        "hsh": "26bbcdc3fffb23a3bbf79fdf5099d9d9",
-        "description": "Égayant ce paysage hivernal, un sizerin flammé se pose sur une tige d’aulne en quête de nourriture. Ces petits oiseaux arrivent en grand nombre au Canada et dans le nord des États-Unis, lorsque les ressources alimentaires se font rares plus au nord."
-    },
-    {
-        "fullstartdate": "202612122300",
-        "date": "20261213",
-        "url": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116",
-        "copyright": "Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)",
-        "copyrightKeyword": "cheval islandais",
-        "hsh": "f771bb00799739c3585ecef085eb9a9d"
+        "hsh": "26bbcdc3fffb23a3bbf79fdf5099d9d9"
     }
 ]
