@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612220000",
+        "date": "20261223",
+        "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-GB3925885170_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-GB3925885170",
+        "copyright": "Festive lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+        "copyrightKeyword": "nubble lighthouse maine",
+        "hsh": "cfb7f27dfb722d41e79efc8b41c2f737",
+        "description": "Cape Neddick Light shines a little brighter during December in today's image, with festive lights tracing the lighthouse and keeper's house above Maine's snowy coastline. Better known as Nubble Light or simply the Nubble, the lighthouse – one of 65 in the state – was built on this rocky granite outcrop just off the coast from York and has guided sailors along the coast since 1879. While the lighthouse and grounds aren't currently open to the public, the Nubble continues to shine over the Atlantic today. Each Christmas, thousands of twinkling lights transform the beloved landmark into a scene worthy of a greetings card.",
+        "maplink": "43.165217,-70.591122"
+    },
+    {
         "fullstartdate": "202612210000",
         "date": "20261222",
         "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-GB2331509568_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.BlackForest_EN-GB4434009711",
         "copyright": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
         "copyrightKeyword": "Ravenna Gorge Christmas Market",
-        "hsh": "a3aae93fe61efdc15fe4708ffe842a0c",
-        "description": "While many Christmas markets favour town squares lined with shops and churches, the market pictured here embraces the steep, wooded hills of the Ravenna Gorge in Baden-Württemberg, south-west Germany. Huddled beneath the arches of a towering viaduct in the heart of the Black Forest, this small market features stallholders selling wooden toys, cuckoo clocks and other local crafts. Food lovers can follow their noses to stalls packed with Black Forest delicacies to warm themselves up, washed down with mulled wine, hot chocolate or warm spiced apple juice. To complete the festive scene, the arches of the Ravenna Bridge light up in different colours after dark, while train whistles echo through the gorge, announcing their arrival before they rumble overhead.",
-        "maplink": "47.917423,8.074422"
-    },
-    {
-        "fullstartdate": "202612140000",
-        "date": "20261215",
-        "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584",
-        "copyright": "Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)",
-        "copyrightKeyword": "redpoll",
-        "hsh": "def85c9d3dd171e898cf254d3754fce7"
+        "hsh": "a3aae93fe61efdc15fe4708ffe842a0c"
     }
 ]
