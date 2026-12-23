@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612220500",
+        "date": "20261222",
+        "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_FR-CA8955420489_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.HolidayNeddick_FR-CA8955420489",
+        "copyright": "Illuminations de Noël au phare de Cape Neddick, Maine, États-Unis (© DenisTangneyJr/Getty Images)",
+        "copyrightKeyword": "phare nubble maine",
+        "hsh": "236e7e53807309a1ee8acb4f114c562f",
+        "description": "Le phare de Cape Neddick brille d’un éclat particulier pendant le temps des Fêtes. Dans l’image du jour, des guirlandes lumineuses soulignent sa silhouette ainsi que celle de la maison du gardien, dominant la côte enneigée du Maine. Mieux connu sous le nom de Nubble Light ou simplement le Nubble, ce phare est l’un des 65 que compte l’État. Construit en 1879 sur un petit îlot rocheux au large de York, il guide les marins le long de la côte depuis près de 150 ans. Bien que le phare et son terrain ne soient actuellement pas ouverts au public, ses lumières continuent de veiller sur l’Atlantique. Chaque année, des milliers d’ampoules scintillantes transforment ce monument emblématique en un décor digne d’une carte de vœux.",
+        "maplink": "43.165217,-70.591122"
+    },
+    {
         "fullstartdate": "202612210500",
         "date": "20261221",
         "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_FR-CA8481470018_1920x1080.jpg",
@@ -72,17 +83,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.BlackForest_FR-CA7047805904",
         "copyright": "Marché de Noël dans les gorges de Ravenna, en Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)",
         "copyrightKeyword": "Gorges Ravenna Marché Noël",
-        "hsh": "ee4b0ef4e2dbab60750e7e5794618b29",
-        "description": "Contrairement à de nombreux marchés de Noël installés sur les places des villes, celui des gorges de Ravenna se niche au cœur des collines boisées du Bade-Wurtemberg, dans le sud-ouest de l’Allemagne. Blotti sous les arches du majestueux viaduc de Ravenna, en pleine Forêt-Noire, il réunit des artisans proposant jouets en bois, coucous et autres créations locales. Les visiteurs peuvent aussi savourer les spécialités régionales accompagnées de vin chaud, de chocolat chaud ou de cidre. À la tombée de la nuit, les arches du viaduc s’illuminent de couleurs changeantes, tandis que le sifflement des trains résonne dans la gorge avant leur passage au-dessus de cette scène féerique.",
-        "maplink": "47.917423,8.074422"
-    },
-    {
-        "fullstartdate": "202612140500",
-        "date": "20261214",
-        "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-CA6853780943_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-CA6853780943",
-        "copyright": "Sizerin flammé perché dans un aulne sous une tempête de neige, New York, États-Unis (© Marie Read/Minden Pictures)",
-        "copyrightKeyword": "Sizerin flammé",
-        "hsh": "0686ff3dfd7d5e831910e022f334c988"
+        "hsh": "ee4b0ef4e2dbab60750e7e5794618b29"
     }
 ]
