@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612262300",
+        "date": "20261227",
+        "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_IT-IT2165522838_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.GreenlandAurora_IT-IT2165522838",
+        "copyright": "Aurora boreale su Ilulissat, Groenlandia (© nevereverro/Getty Images)",
+        "copyrightKeyword": "Ilulissat",
+        "hsh": "f227a79705a009d43b9b262d28fef6ae",
+        "description": "Ilulissat riposa sotto le luci colorate dell’aurora boreale, sulla costa occidentale della Groenlandia. Questa suggestiva cittadina artica si affaccia su un immenso fiordo glaciale, lungo il quale giganteschi iceberg, originati da uno dei ghiacciai più attivi al mondo, si spostano lentamente verso il mare. I più imponenti possono restare incagliati per anni, svettando maestosi sopra le imbarcazioni. Altri si capovolgono all’improvviso. Uno spettacolo naturale straordinario, alle porte di questa piccola città dalle sfumature mozzafiato.",
+        "maplink": "69.21646,-51.11103"
+    },
+    {
         "fullstartdate": "202612252300",
         "date": "20261226",
         "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_IT-IT1629478012_1920x1080.jpg",
@@ -71,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193",
         "copyright": "Aurora boreale su Hamnøy, Norvegia (© Piotr Krzeslak/Shutterstock)",
         "copyrightKeyword": "Hamnøy Norvegia",
-        "hsh": "61ff4c7b37d1b9315bcbab7957e417cb",
-        "description": "Nastri di luce verde danzano nel cielo delle isole Lofoten, in Norvegia, illuminando il villaggio di Hamnøy, incastonato tra vette innevate e gelide acque scure. Sulla costa ghiacciata risaltano i “rorbuer”, i tradizionali rifugi rossi dei pescatori, testimonianza di un legame secolare tra uomo e mare. Nel periodo a cavallo del solstizio d'inverno, sulle isole cala la notte polare, con il sole che si nasconde per alcune settimane dietro l'orizzonte. Mentre l'aurora boreale illumina il cielo notturno, al crepuscolo il paesaggio si scalda di colori, regalando un suggestivo spettacolo di luci.",
-        "maplink": "67.946083,13.132594"
-    },
-    {
-        "fullstartdate": "202612182300",
-        "date": "20261219",
-        "url": "https://www.bing.com/th?id=OHR.Ailuropoda_IT-IT2555328599_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.Ailuropoda_IT-IT2555328599",
-        "copyright": "Due panda giganti arrampicati su un albero, Sichuan, Cina (© Juan Carlos Munoz/Minden)",
-        "copyrightKeyword": "panda gigante",
-        "hsh": "37a494372634159ab5151db6ad437e3a"
+        "hsh": "61ff4c7b37d1b9315bcbab7957e417cb"
     }
 ]

@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612262300",
+        "date": "20261227",
+        "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129",
+        "copyright": "Aurore boréale au-dessus d'Ilulissat, Groenland (© nevereverro/Getty Images)",
+        "copyrightKeyword": "Ilulissat",
+        "hsh": "ab4b41983e781feb27f82ec7bcab3e09",
+        "description": "Ilulissat, troisième ville du Groenland située sur la côte ouest, compte environ 5.000 habitants et presque autant de chiens de traîneau. Si tout semble paisible la nuit sous les aurores boréales, Ilulissat bénéficie aussi en journée d’une vue imprenable sur l’un des paysages les plus spectaculaires au monde. La ville, dont le nom signifie « iceberg » en Groenlandais, surplombe un fjord glaciaire, classé au patrimoine mondial de l’Unesco. D’énormes icebergs dérivent sur ce fleuve de glace vers la mer après s’être détachés de l’un des glaciers les plus actifs au monde, le Sermeq Kujalleq. Certains sont si imposants qu’ils restent coincés dans le fjord pendant des années, dominant les bateaux qui passent. D’autres se renversent soudainement, offrant aux visiteurs un spectacle naturel impressionnant.",
+        "maplink": "69.21646,-51.11103"
+    },
+    {
         "fullstartdate": "202612252300",
         "date": "20261226",
         "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_FR-FR9458472631_1920x1080.jpg",
@@ -71,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720",
         "copyright": "Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock)",
         "copyrightKeyword": "Hamnoy îles Lofoten Norvège",
-        "hsh": "32f7b04c452c91828dfb0aad61496bd1",
-        "description": "Des rubans de lumière verts dansent au-dessus des îles Lofoten, illuminant le village de pêcheurs de Hamnøy, niché entre des sommets enneigés et les eaux sombres du littoral. Les cabanes traditionnelles des pêcheurs, appelées « rorbuer », égayent le littoral, reflétant un mode de vie façonné au fil des siècles. Hamnøy témoigne du lien durable qui unit les communautés des îles Lofoten à la mer.",
-        "maplink": "67.946083,13.132594"
-    },
-    {
-        "fullstartdate": "202612182300",
-        "date": "20261219",
-        "url": "https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367",
-        "copyright": "Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden)",
-        "copyrightKeyword": "panda géant",
-        "hsh": "097ae7390dbfc97b2ac6ef70b4547dc5"
+        "hsh": "32f7b04c452c91828dfb0aad61496bd1"
     }
 ]

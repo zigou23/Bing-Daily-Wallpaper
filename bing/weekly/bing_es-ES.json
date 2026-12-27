@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612262300",
+        "date": "20261227",
+        "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_ES-ES9559442015_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.GreenlandAurora_ES-ES9559442015",
+        "copyright": "Aurora boreal sobre Ilulissat, Groenlandia (© nevereverro/Getty Images)",
+        "copyrightKeyword": "Ilulissat",
+        "hsh": "48f080cab3eee6ada55486bebae47314",
+        "description": "Esta escena ártica capta la noche en Ilulissat, en la costa occidental de Groenlandia. Esta pequeña ciudad alberga a unas 5000 personas y a casi tantos perros de trineo. Aunque todo parezca tranquilo, Ilulissat tiene un asiento de primera fila ante uno de los paisajes más dinámicos y espectaculares del mundo.",
+        "maplink": "69.21646,-51.11103"
+    },
+    {
         "fullstartdate": "202612252300",
         "date": "20261226",
         "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ES-ES9438103370_1920x1080.jpg",
@@ -71,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935",
         "copyright": "Aurora boreal sobre Hamnøy, en Noruega (© Piotr Krzeslak/Shutterstock)",
         "copyrightKeyword": "Hamnøy Noruega",
-        "hsh": "a22f472c762587fee65ea98ea2593157",
-        "description": "Cintas verdes de luz bailan sobre las islas Lofoten de Noruega e iluminan el pueblo pesquero de Hamnøy, entre cumbres nevadas y oscuras aguas costeras. Las tradicionales cabañas de pescadores, o rorbuer, alegran la orilla en la imagen de hoy y reflejan un modo de vida moldeado durante siglos por la herencia pesquera de la región. Hacia el solsticio de invierno, las islas viven la noche polar, cuando el sol permanece bajo el horizonte durante varias semanas. Aunque la aurora boreal puede aparecer en el cielo nocturno, durante unas horas un suave crepúsculo envuelve también el paisaje en tonos azules, rosas, naranjas y morados. Bajo las empinadas montañas y la colorida aurora, el pueblo pesquero refleja el vínculo duradero entre las comunidades de las islas Lofoten y el mar.",
-        "maplink": "67.946083,13.132594"
-    },
-    {
-        "fullstartdate": "202612182300",
-        "date": "20261219",
-        "url": "https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.Ailuropoda_ES-ES8648031847",
-        "copyright": "Dos pandas gigantes trepando a un árbol, Sichuan, China (© Juan Carlos Munoz/Minden)",
-        "copyrightKeyword": "pandas gigantes",
-        "hsh": "535e9434cc7465f24fbc7edcc19bb329"
+        "hsh": "a22f472c762587fee65ea98ea2593157"
     }
 ]
