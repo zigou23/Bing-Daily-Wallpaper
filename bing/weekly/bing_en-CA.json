@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612270500",
+        "date": "20261227",
+        "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-CA1454038598_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-CA1454038598",
+        "copyright": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)",
+        "copyrightKeyword": "Ilulissat",
+        "hsh": "9099c0cab72c605515898fcb6b4e976a",
+        "description": "This Arctic scene captures nighttime at Ilulissat, on Greenland's west coast. This small city is home to roughly 5,000 people and nearly as many sled dogs. While all may look tranquil, Ilulissat has a front-row seat on one of the world's most dynamic and dramatic landscapes. The city is perched at the edge of the Ilulissat Icefjord, a huge river of ice that gargantuan icebergs float down on their way out to sea, after breaking off from one of the world's most active glaciers. Some are so big they get stuck in the fjord for years, towering above passing boats or flipping over in dramatic fashion—an awesome natural spectacle to witness up close. All on the doorstep of this small city, snoozing beneath the northern lights.",
+        "maplink": "69.21646,-51.11103"
+    },
+    {
         "fullstartdate": "202612260500",
         "date": "20261226",
         "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-CA1014288439_1920x1080.jpg",
@@ -71,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.Hamnoy_EN-CA3155196649",
         "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
         "copyrightKeyword": "Hamnoy Norway",
-        "hsh": "cc7ee1f08588aa0e17f14790a175e209",
-        "description": "Green ribbons of light dance above Norway's Lofoten Islands, illuminating the fishing village of Hamnøy among snow-covered peaks and dark coastal waters. Traditional fishermen's cabins, or rorbuer, brighten the shoreline in today's image, reflecting a way of life shaped over centuries by the region's fishing heritage. Around the winter solstice, the islands experience polar night, when the sun remains below the horizon for several weeks. While the Northern Lights may appear in the night sky, hours of soft twilight also glow across the landscape in shades of blue, pink, orange and purple. Beneath the steep mountains and colourful aurora, the fishing village reflects the enduring connection between the Lofoten Islands' communities and the sea.",
-        "maplink": "67.946083,13.132594"
-    },
-    {
-        "fullstartdate": "202612190500",
-        "date": "20261219",
-        "url": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-CA4552764510_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-CA4552764510",
-        "copyright": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
-        "copyrightKeyword": "giant pandas",
-        "hsh": "32e4e1ce0b251279cd80162b8ebb529c"
+        "hsh": "cc7ee1f08588aa0e17f14790a175e209"
     }
 ]

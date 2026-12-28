@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612272300",
+        "date": "20261228",
+        "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_ES-ES1141504065_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.GwaliorTemple_ES-ES1141504065",
+        "copyright": "Templo Sas Bahu, Fuerte de Gwalior, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)",
+        "copyrightKeyword": "Fuerte de Gwalior, Madhya Pradesh",
+        "hsh": "f9fe127445be494ac13ff6b06cbbd8d2",
+        "description": "Estas paredes y pilares intrincadamente tallados se encuentran en los templos gemelos de Sas Bahu, situados dentro de una antigua y extensa fortaleza del centro de la India. Se cree que datan de finales del siglo XI y sufrieron daños durante las guerras e invasiones posteriores, pero los visitantes aún pueden apreciar su artesanía: esculturas complejas y pilares ornamentados tallados en arenisca, magníficos ejemplos de la escultura de los templos indios.",
+        "maplink": "26.232143,78.169252"
+    },
+    {
         "fullstartdate": "202612262300",
         "date": "20261227",
         "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_ES-ES9559442015_1920x1080.jpg",
@@ -71,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.KunmingSolstice_ES-ES8835328013",
         "copyright": "El Puente de los Diecisiete Arcos sobre el lago Kunming, en el Palacio de Verano de Pekín, China (© bingdian/Getty Images)",
         "copyrightKeyword": "solsticio de invierno",
-        "hsh": "4e327a69a7411cfdef639162e6a0a6f6",
-        "description": "Construido en 1750 durante la dinastía Qing, el Puente de los Diecisiete Arcos del Palacio de Verano de Pekín conecta la isla de Nanhu, un popular atractivo turístico, con la orilla oriental del lago Kunming y presenta 17 arcos tallados en granito gris verdoso. Cientos de postes de mármol blanco a lo largo de los 150 metros del puente están decorados con leones de piedra. Algunos parecen estar de patrulla y otros, jugar al escondite, pero todos se construyeron como símbolos protectores para ahuyentar a los malos espíritus.",
-        "maplink": "39.990751,116.277727"
-    },
-    {
-        "fullstartdate": "202612192300",
-        "date": "20261220",
-        "url": "https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.Hamnoy_ES-ES8739364935",
-        "copyright": "Aurora boreal sobre Hamnøy, en Noruega (© Piotr Krzeslak/Shutterstock)",
-        "copyrightKeyword": "Hamnøy Noruega",
-        "hsh": "a22f472c762587fee65ea98ea2593157"
+        "hsh": "4e327a69a7411cfdef639162e6a0a6f6"
     }
 ]
