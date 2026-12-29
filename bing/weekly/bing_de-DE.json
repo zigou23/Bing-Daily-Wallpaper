@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202612282300",
+        "date": "20261229",
+        "url": "https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409",
+        "copyright": "Die Chocolate Hills auf Bohol, Philippinen (© Maciej Rutkowski/Getty Images)",
+        "copyrightKeyword": "Chocolate Hills, Bohol, Philippinen",
+        "hsh": "de0d415a236d49ab4c57446d08eb1ff4",
+        "description": "Diese Hügel mit dem ungewöhnlichen Namen \"Chocolate Hills\" (Schokoladehügel) liegen auf der Insel Bohol, eingebettet in eine tropische Landschaft, und zählen zu den faszinierendsten Naturwundern der Philippinen. Hunderte dieser erstaunlich symmetrischen, kegelförmigen Hügel, einige bis zu 120 Meter hoch, erstrecken sich so weit das Auge reicht.  Während der Trockenzeit färbt sich das Gras auf den Hügeln kakaobraun – daher der Name –, wird aber wieder grün, sobald der Regen zurückkehrt. Vermutlich haben tektonische Verschiebungen den Kalkstein alter Korallenriffe vom Meeresboden angehoben, die dann durch Regen und Erosion über Millionen von Jahren zu diesen maulwurfshügelartigen Erhebungen geformt wurden. Für manche klingen lokale Legenden vielleicht plausibler: Die Hügel sollen die Überreste von Felsbrocken sein, die miteinander kämpfende Riesen geworfen haben, oder aber die Tränen eines Riesen, dessen Herz gebrochen wurde.",
+        "maplink": "9.861155,124.135165"
+    },
+    {
         "fullstartdate": "202612272300",
         "date": "20261228",
         "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_1920x1080.jpg",
@@ -71,17 +82,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.HolidayNeddick_DE-DE9346584589",
         "copyright": "Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA (© DenisTangneyJr/Getty Images)",
         "copyrightKeyword": "Nubble Leuchtturm Maine",
-        "hsh": "97179572fc96893846918d49aaf6c5a1",
-        "description": "Auf dem heutigen Bild strahlt der Leuchtturm von Cape Neddick in der Weihnachtszeit besonders hell, denn festliche Lichter schmücken ihn und das Haus des Leuchtturmwärters über der verschneiten Küste von Maine. Der Leuchtturm ist einer von insgesamt 65 im gesamten Bundesstaat und wurde auf der Felseninsel Nubble vor der Küste von York errichtet, wo er seit 1879 Seefahrern dabei hilft, sicher durch die Gewässer zu navigieren. Auch wenn er derzeit nicht für die Öffentlichkeit zugänglich ist, strahlt sein Lichtkegel auch heute noch über den Atlantik und jedes Jahr zur Weihnachtszeit verwandeln Tausende funkelnder Lichter das beliebte Wahrzeichen in eine Szene, die wie das perfekte Motiv für eine Weihnachtskarte aussieht.",
-        "maplink": "43.165217,-70.591122"
-    },
-    {
-        "fullstartdate": "202612202300",
-        "date": "20261221",
-        "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_DE-DE8836702387_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.KunmingSolstice_DE-DE8836702387",
-        "copyright": "Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China (© bingdian/Getty Images)",
-        "copyrightKeyword": "Wintersonnenwende",
-        "hsh": "034608d17c473317eec354fe197f59cb"
+        "hsh": "97179572fc96893846918d49aaf6c5a1"
     }
 ]
