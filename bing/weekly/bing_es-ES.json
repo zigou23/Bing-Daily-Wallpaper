@@ -1,5 +1,15 @@
 [
     {
+        "fullstartdate": "202612292300",
+        "date": "20261230",
+        "url": "https://www.bing.com/th?id=OHR.CastleCalascio_ES-ES2597929089_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.CastleCalascio_ES-ES2597929089",
+        "copyright": "Castillo de Rocca Calascio, Abruzos, Italia (© Robert Harding/Adobe Stock)",
+        "copyrightKeyword": "Castillo de Rocca Calascio, L'Aquila, Abruzos",
+        "hsh": "06aa4fa0d97c96a37acf348a729fc85d",
+        "description": "Al caer el crepúsculo sobre los Apeninos, una aldea medieval se acurruca bajo una de las fortalezas más elevadas de Italia. Tanto la fortaleza de Rocca Calascio como la aldea quedaron muy dañadas por un devastador terremoto en 1703 y hoy están en su mayor parte abandonadas. Aun así, senderistas y turistas siguen haciendo el camino hasta Rocca Calascio, que se alza a unos 1460 m sobre el nivel del mar, en la provincia de L'Aquila."
+    },
+    {
         "fullstartdate": "202612282300",
         "date": "20261229",
         "url": "https://www.bing.com/th?id=OHR.BoholHills_ES-ES1439708923_1920x1080.jpg",
@@ -71,17 +81,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.EdinburghHoliday_ES-ES9018297415",
         "copyright": "Restaurante The Dome, en Edimburgo, Escocia (© Chris Mitchell Photography/Getty Images)",
         "copyrightKeyword": "The Dome Edimburgo Navidad",
-        "hsh": "529d6248ccdcc8cb3906de4f20fc4a48",
-        "description": "Miles de luces centelleantes se enroscan en las imponentes columnas de The Dome de Edimburgo y transforman su señorial fachada en el espectáculo navideño que se ve en la imagen de hoy. Antigua sede de un banco, el edificio cuenta también con balaustres dorados, techos abovedados y una cúpula central, y su diseño evoca un templo griego clásico en medio de la bulliciosa ciudad.",
-        "maplink": "55.953504,-3.195627"
-    },
-    {
-        "fullstartdate": "202612212300",
-        "date": "20261222",
-        "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_ES-ES8923613307_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.HolidayNeddick_ES-ES8923613307",
-        "copyright": "Luces navideñas en el faro de Cape Neddick, en York, Maine, EE. UU. (© DenisTangneyJr/Getty Images)",
-        "copyrightKeyword": "faro Nubble Maine",
-        "hsh": "366650467335a60b7c61e72c1b54da7e"
+        "hsh": "529d6248ccdcc8cb3906de4f20fc4a48"
     }
 ]
