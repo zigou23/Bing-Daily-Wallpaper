@@ -1,5 +1,15 @@
 [
     {
+        "fullstartdate": "202612300500",
+        "date": "20261230",
+        "url": "https://www.bing.com/th?id=OHR.CastleCalascio_FR-CA4677496295_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.CastleCalascio_FR-CA4677496295",
+        "copyright": "Château de Rocca Calascio, Abruzzes, Italie (© Robert Harding/Adobe Stock)",
+        "copyrightKeyword": "Château Rocca Calascio, Abruzzes",
+        "hsh": "21dcaf1aa4655d4df3592fe1250f7f26",
+        "description": "À la tombée du jour sur les Apennins, le hameau médiéval de Rocca Calascio se blottit sous l’une des plus hautes forteresses d’Italie. Situé à environ 1 460 mètres d’altitude dans la province de L’Aquila, ce site historique attire encore de nombreux visiteurs. Probablement construite comme tour de guet vers l’an 1000, la forteresse a ensuite été renforcée pour protéger les routes pastorales. Après le violent séisme de 1703, le village a été largement abandonné et ses habitants se sont installés plus bas. Aujourd’hui, les ruines restaurées et les bâtiments préservés témoignent encore de son passé médiéval."
+    },
+    {
         "fullstartdate": "202612290500",
         "date": "20261229",
         "url": "https://www.bing.com/th?id=OHR.BoholHills_FR-CA4501201264_1920x1080.jpg",
@@ -71,17 +81,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-CA9210174376",
         "copyright": "Le Dome, Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images)",
         "copyrightKeyword": "le dome édimbourg noël",
-        "hsh": "bf567da9c2dfe00f160443855004c03d",
-        "description": "Des milliers de lumières scintillantes s’enroulent autour des imposantes colonnes du Dôme, à Édimbourg, transformant sa majestueuse façade en un véritable spectacle des Fêtes. Ancien siège d’une banque, cet édifice remarquable se distingue par ses balustrades dorées, ses plafonds voûtés et son imposant dôme central, dont l’architecture évoque un temple grec au cœur de la capitale écossaise. Aujourd’hui converti en restaurant et bar réputé, le Dôme est devenu l’une des adresses les plus emblématiques de la ville pendant la période des Fêtes. Chaque année, des milliers de lumières, de guirlandes et d’ornements parent le bâtiment, créant l’un des décors festifs les plus célèbres d’Édimbourg et attirant visiteurs et habitants venus admirer cette mise en scène lumineuse.",
-        "maplink": "55.953504,-3.195627"
-    },
-    {
-        "fullstartdate": "202612220500",
-        "date": "20261222",
-        "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_FR-CA8955420489_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.HolidayNeddick_FR-CA8955420489",
-        "copyright": "Illuminations de Noël au phare de Cape Neddick, Maine, États-Unis (© DenisTangneyJr/Getty Images)",
-        "copyrightKeyword": "phare nubble maine",
-        "hsh": "236e7e53807309a1ee8acb4f114c562f"
+        "hsh": "bf567da9c2dfe00f160443855004c03d"
     }
 ]
