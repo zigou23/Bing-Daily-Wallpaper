@@ -77,14 +77,14 @@
     },
     "2026": {
       "regions": {
-        "bing_ROW": 364,
+        "bing_ROW": 365,
         "bing_de-DE": 365,
-        "bing_en-CA": 364,
+        "bing_en-CA": 365,
         "bing_en-GB": 364,
         "bing_en-IN": 365,
-        "bing_en-US": 364,
+        "bing_en-US": 365,
         "bing_es-ES": 365,
-        "bing_fr-CA": 364,
+        "bing_fr-CA": 365,
         "bing_fr-FR": 365,
         "bing_it-IT": 365,
         "bing_ja-JP": 365,
@@ -94,9 +94,17 @@
     },
     "2027": {
       "regions": {
-        "bing_en-GB": 1
+        "bing_de-DE": 1,
+        "bing_en-GB": 2,
+        "bing_en-IN": 1,
+        "bing_es-ES": 1,
+        "bing_fr-FR": 1,
+        "bing_it-IT": 1,
+        "bing_ja-JP": 1,
+        "bing_pt-BR": 1,
+        "bing_zh-CN": 1
       }
     }
   },
-  "currentYear": 2026
+  "currentYear": 2027
 }
