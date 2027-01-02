@@ -1,5 +1,16 @@
 [
     {
+        "fullstartdate": "202701012300",
+        "date": "20270102",
+        "url": "https://www.bing.com/th?id=OHR.BlancMassif_DE-DE3857599008_1920x1080.jpg",
+        "urlbase": "https://www.bing.com/th?id=OHR.BlancMassif_DE-DE3857599008",
+        "copyright": "Die Mont-Blanc-Gruppe spiegelt sich in den Lacs des Cheserys, Chamonix, Haute-Savoie, Frankreich (© Roberto Moiola/Getty Images)",
+        "copyrightKeyword": "Mont-Blanc-Gruppe, Frankreich",
+        "hsh": "22bfaa5ee17719c32effec1823215f7e",
+        "description": "Wie ein natürlicher Spiegel reflektieren die Chéserys-Seen die schroffen Berggipfel der Mont-Blanc-Gruppe oberhalb von Chamonix in Frankreich. Der Mont Blanc ist mit rund 4.805 Metern der höchsten Gipfel der Alpen und gibt der Bergkette, die sich über Frankreich, Italien und der Schweiz erstreckt, ihren Namen. Seilbahnen und Wanderwege bieten Besuchern verschiedene Möglichkeiten die Schönheit der Hochalpen zu erkunden, wie zum Beispiel die Aussicht von den hochgelegenen Chéserys-Seen. An sonnigen und windstillen Tagen spiegeln sich die Gipfel in den klaren Bergseen wider, wie auf dem heutigen Bild.",
+        "maplink": "45.833611,6.865"
+    },
+    {
         "fullstartdate": "202612312300",
         "date": "20270101",
         "url": "https://www.bing.com/th?id=OHR.TreeLions_DE-DE4915515039_1920x1080.jpg",
@@ -70,17 +81,6 @@
         "urlbase": "https://www.bing.com/th?id=OHR.DerbyshireSnow_DE-DE0035073771",
         "copyright": "Peak-District-Nationalpark, Derbyshire, England (© Pete Rowbottom/Getty Images)",
         "copyrightKeyword": "Zweiter Weihnachtsfeiertag",
-        "hsh": "a59f23aa2678d59dc17e3e1beb170c91",
-        "description": "Und tief durchatmen. Der erste Weihnachtsfeiertag ist vorbei, und es ist Wochenende – Zeit, sich zu entspannen, neue Kraft zu tanken und die Reste des Festessens zu genießen. Wer nach dem vielen Essen Bewegung braucht, macht einen Winterspaziergang, geht Schlittschuhlaufen oder holt bei Schnee den Schlitten aus dem Keller. Andere fahren zum Skifahren in die Berge oder machen es sich nach einer Schneeballschlacht mit einer Tasse Glühwein oder heißer Schokolade gemütlich.",
-        "maplink": "53.34495,-1.777892"
-    },
-    {
-        "fullstartdate": "202612242300",
-        "date": "20261225",
-        "url": "https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_1920x1080.jpg",
-        "urlbase": "https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201",
-        "copyright": "Rentiere im Winter, Lappland, Finnland (© Oliver Borchert/Shutterstock)",
-        "copyrightKeyword": "Weihnachtstag",
-        "hsh": "506f5fbdf430b47b7a524e6fd4330e86"
+        "hsh": "a59f23aa2678d59dc17e3e1beb170c91"
     }
 ]
